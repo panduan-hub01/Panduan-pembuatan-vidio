@@ -84,9 +84,16 @@ tidak ada salah referensi.
    detik, nada narator, narasi persis, teks layar persis, pose dan
    ekspresi. Jangan mengubah, memanjangkan, atau menggabungkan
    adegan sendiri.
-6. Ambil latar dari `aset/latar/` sesuai kategori di naskah, ikon
-   dari `aset/ikon/` bila perlu. Jangan memakai latar atau ikon dari
-   luar repo.
+6. Latar: file di `aset/latar/` (latar-sains.svg, latar-psikologi.svg,
+   latar-kesehatan.svg, latar-umum.svg) adalah patokan WARNA DASAR
+   per kategori, bukan gambar latar jadi yang ditempel. Ambil file
+   sesuai kategori naskah sebagai patokan warnanya, lalu gambar
+   ruangan berdetailnya mengikuti naskah (minimarket, dapur, warung,
+   dan sebagainya). Kalau naskah menyebut nama file aset tertentu,
+   pakai file itu. Kalau naskah tidak menyebut nama file, itu BUKAN
+   kekurangan dan bukan alasan berhenti: pakai patokan warna
+   kategori di atas. Ikon dari `aset/ikon/` bila naskah menyebutnya
+   atau adegan membutuhkannya. Jangan memakai aset dari luar repo.
 7. Buat videonya: vertikal 9:16, durasi sesuai naskah (30-60 detik),
    adegan 3-5 detik, ekspresi berubah tiap adegan, kamera diam dan
    stabil, teks pop mengikuti kata kunci, hanya narator yang bicara

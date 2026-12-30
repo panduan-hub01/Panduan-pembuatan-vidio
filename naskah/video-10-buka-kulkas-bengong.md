@@ -1,6 +1,7 @@
 # Naskah Video 10 — Buka Kulkas Cuma Bengong
 
 - Kategori: umum/humor
+- Patokan warna latar: `aset/latar/latar-umum.svg` (kuning muda), ruangan berdetail digambar mengikuti naskah
 - Durasi target: 50 detik, vertikal 9:16
 - Konsep: narator excited energi 8/10 + adegan + teks sangat besar. Tokoh tidak bicara.
 - Hook terpilih: "Buka kulkas, BENGONG, tutup lagi. Itu NGAPAIN?"

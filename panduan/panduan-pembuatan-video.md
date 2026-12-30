@@ -58,11 +58,18 @@ tidak ada salah referensi.
    detik, nada narator, narasi persis, teks layar persis, pose dan
    ekspresi. Jangan mengubah, memanjangkan, atau menggabungkan
    adegan sendiri.
-6. Ambil latar dari `aset/latar/` sesuai kategori di naskah, ikon
-   dari `aset/ikon/` bila perlu. Jangan memakai latar atau ikon dari
-   luar repo.
+6. Latar: file di `aset/latar/` (latar-sains.svg, latar-psikologi.svg,
+   latar-kesehatan.svg, latar-umum.svg) adalah patokan WARNA DASAR
+   per kategori, bukan gambar latar jadi yang ditempel. Ambil file
+   sesuai kategori naskah sebagai patokan warnanya, lalu gambar
+   ruangan berdetailnya mengikuti naskah (minimarket, dapur, warung,
+   dan sebagainya). Kalau naskah menyebut nama file aset tertentu,
+   pakai file itu. Kalau naskah tidak menyebut nama file, itu BUKAN
+   kekurangan dan bukan alasan berhenti: pakai patokan warna
+   kategori di atas. Ikon dari `aset/ikon/` bila naskah menyebutnya
+   atau adegan membutuhkannya. Jangan memakai aset dari luar repo.
 7. Buat videonya: vertikal 9:16, durasi sesuai naskah (30-60 detik),
-   adegan 3-5 detik, ekspresi berubah tiap adegan, kamera diam dan
+   adegan pendek 3-7 detik, ekspresi berubah tiap adegan, kamera diam dan
    stabil, teks pop mengikuti kata kunci, hanya narator yang bicara
    dan wajib excited.
 8. Periksa sendiri sebelum lapor: wajah tokoh konsisten dengan
@@ -82,8 +89,7 @@ tidak ada salah referensi.
 - Satu konten yang sama diposting ke YouTube Shorts, Facebook Reels,
   dan Instagram Reels.
 - Kategori: fakta sains, fakta psikologi, fakta kesehatan, fakta umum.
-- Format: video vertikal 9:16, durasi 30-60 detik, target sekitar
-  45 detik. Satu video = satu fakta. Dilarang mencampur dua fakta.
+- Format: video vertikal 9:16, durasi 30-60 detik, target 45-55 detik. Satu video = satu fakta. Dilarang mencampur dua fakta.
 - Yang bicara hanya SATU narator/pengisi suara tetap. Suara ini ciri
   khas kanal, tidak boleh berganti tanpa izin Bos.
 - DILARANG presenter ala berita yang bicara ke kamera.
@@ -230,9 +236,11 @@ berdampingan dengan lembar tokoh dan frame video referensi:
 
 1. Detik 0-3: HOOK. Lihat `panduan/skill-riset-hook.md`. Tanpa sapaan,
    tanpa logo, tanpa kalimat "di video ini kita akan membahas".
-2. Detik 3-40: isi fakta, dibagi 3-5 adegan pendek. Setiap adegan
-   punya satu kalimat narasi, satu teks layar, satu gambar adegan.
-3. Detik terakhir (sekitar 5 detik): kesimpulan satu kalimat plus
+2. Setelah hook sampai sekitar 5 detik sebelum akhir: isi cerita/
+   fakta, dibagi menjadi 8-10 adegan pendek (untuk video 45-55
+   detik). Setiap adegan punya narasi, satu teks layar, satu gambar
+   adegan, dan ekspresi tokoh yang berubah.
+3. Sekitar 5-7 detik terakhir: kesimpulan satu kalimat plus
    ajakan follow. Jawaban inti fakta boleh ditahan sampai bagian ini
    supaya penonton menonton sampai selesai.
 
@@ -306,8 +314,14 @@ tinggal mengikuti arahan di naskah persis seperti tertulis.
 Karena itu naskah WAJIB jelas dan rinci, supaya anggota tidak perlu
 menebak:
 
-- Adegan dipecah pendek-pendek, sekitar 3-5 detik per adegan. Satu
-  adegan tidak boleh bertahan terlalu lama dengan kondisi yang sama.
+- Adegan dipecah pendek-pendek: umumnya 3-7 detik per adegan, total
+  8-10 adegan untuk video 45-55 detik. Adegan 6-8 detik boleh bila
+  di dalamnya ada perubahan visual/ekspresi, bukan kondisi diam yang
+  sama. Yang dilarang adalah satu kondisi visual bertahan lama
+  tanpa perubahan, bukan angka detiknya. Tabel adegan di naskah yang
+  sudah disetujui Bos adalah patokan akhir: anggota mengikuti tabel
+  itu apa adanya dan tidak memecah/menggabungkan sendiri hanya
+  karena hitungan adegannya beda dari patokan umum ini.
 - Setiap adegan ditulis lengkap: detik, narasi persis, nada narator
   (semangat/penasaran/takjub/geli/hangat), teks layar, pose dan
   ekspresi tokoh, gerakan kamera, dan elemen yang muncul.
