@@ -138,29 +138,22 @@ warna sweater berubah, atau tokoh menjadi hewan.
   hitam, rambut hitam pendek, sweater biru toska, celana krem,
   sepatu oranye tidak berubah antar adegan dan antar video.
 
-## 6B. Anti-monoton: naskah dan adegan kompleks (WAJIB)
+## 6B. Naskah dan arahan adegan (WAJIB)
 
-- DILARANG satu kondisi/adegan yang sama bertahan terlalu lama.
-  Visual WAJIB berubah minimal tiap 3-5 detik: ganti pose, ekspresi,
-  sudut kamera (zoom in/out, geser), latar, atau munculkan elemen
-  baru (ikon, tanda tanya, balon pikiran, efek gerak).
-- Setiap kalimat narasi punya gerakan visualnya sendiri. Tokoh tidak
-  boleh diam membeku sementara narator bicara panjang.
-- Naskah ditulis berlapis, bukan satu fakta lurus: hook, pertanyaan,
-  fakta utama, fakta selipan, contoh sehari-hari yang lucu/relate,
-  lalu penutup. Tiap lapisan ganti adegan.
-- Ekspresi tokoh berubah mengikuti isi: kaget, bingung, mikir,
-  takjub, tertawa, puas. Satu ekspresi untuk seluruh video = GAGAL.
-- Teks layar muncul dengan animasi pop/geser mengikuti kata kunci
-  narator, bukan diam dari awal sampai akhir adegan.
-- Narator bervariasi mengikuti lapisan naskah: semangat di hook,
-  penasaran di pertanyaan, takjub di fakta, geli di bagian lucu,
-  hangat di penutup. Kecepatan dan intonasi berubah-ubah, tidak
-  satu nada untuk seluruh video.
-- Tambahkan efek suara kecil seperlunya (pop, whoosh, ding) pada
-  pergantian adegan supaya ritmenya hidup, tanpa menutupi narator.
-- Pemeriksaan sebelum lapor: tonton tanpa suara, kalau ada 5 detik
-  yang gambarnya terasa sama, adegan itu wajib dipecah/diganti.
+Naskah dibuat oleh Bos/Muse utama, bukan oleh anggota. Anggota
+tinggal mengikuti arahan di naskah persis seperti tertulis.
+
+Karena itu naskah WAJIB jelas dan rinci, supaya anggota tidak perlu
+menebak:
+
+- Adegan dipecah pendek-pendek, sekitar 3-5 detik per adegan. Satu
+  adegan tidak boleh bertahan terlalu lama dengan kondisi yang sama.
+- Setiap adegan ditulis lengkap: detik, narasi persis, nada narator
+  (semangat/penasaran/takjub/geli/hangat), teks layar, pose dan
+  ekspresi tokoh, gerakan kamera, dan elemen yang muncul.
+- Ekspresi dan pose tokoh berubah tiap adegan mengikuti isi narasi.
+- Anggota dilarang mengubah, memanjangkan, atau menggabungkan adegan
+  sendiri. Kalau arahan naskah kurang jelas, berhenti dan tanya Bos.
 
 ## 7. Suara dan musik (WAJIB)
 
