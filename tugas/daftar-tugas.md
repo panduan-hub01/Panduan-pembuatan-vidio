@@ -252,3 +252,31 @@ tidak ada salah referensi.
   sendiri apa adanya. Dilarang posting tanpa perintah Bos.
 - Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
   Bos memeriksa dan memerintahkan posting.
+
+## Tugas Video 8 — Bilang Tidak Pedas, Padahal Keringatan
+
+- Status: belum
+- Penanggung jawab: -
+- Baca dulu: ikuti ALUR KERJA PEMBUAT VIDEO di atas, naskahnya
+  `naskah/video-08-tidak-pedas.md`
+- Langkah:
+  1. Buat video vertikal 9:16, durasi sekitar 50 detik, persis
+     mengikuti tabel adegan naskah, termasuk nada narator dan kata
+     HURUF KAPITAL yang ditekan. Buat lebih agresif dari referensi,
+     kamera diam dan stabil.
+  2. Tokoh besar mengisi frame 65-80% tinggi frame, kepala besar
+     chibi, rambut bervolume menyapu kanan, mata besar, latar warung
+     berdetail, teks sangat besar (bible bagian 2A). Tokoh digambar
+     ulang sebagai animasi dari referensi lembar tokoh. Dilarang
+     menggerakkan foto.
+  3. Narator excited energi 8/10 dengan arahan suara baku bible
+     bagian 7. Hanya narator yang bicara. Suara lemah/pelan/datar
+     wajib generate ulang.
+  4. Periksa sendiri berdampingan dengan lembar tokoh dan frame
+     referensi: ukuran tokoh, kepala, rambut, mata, kaki, sepatu,
+     latar berdetail, teks terbaca, suara tidak lemah, durasi
+     30-60 detik.
+- Hasil yang dilaporkan: file video jadi beserta hasil pemeriksaan
+  sendiri apa adanya. Dilarang posting tanpa perintah Bos.
+- Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
+  Bos memeriksa dan memerintahkan posting.
