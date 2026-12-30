@@ -38,3 +38,10 @@ warna bajunya: tokoh besar mengisi frame (65-80% tinggi frame),
 kepala besar chibi sekitar sepertiga tinggi badan, rambut bervolume
 menyapu ke kanan, mata besar, badan berisi, kaki tidak kurus,
 sepatu oranye utuh. Rincian dan syarat tolaknya di bible bagian 2A.
+
+Cara memakai lembar tokoh ini WAJIB: unduh file gambar aslinya dan
+masukkan sebagai referensi gambar (image reference/input) ke alat
+generate gambar/video tiap adegan. Membaca cirinya saja tidak cukup.
+Dilarang menggambar tokoh sendiri pakai kode dari deskripsi dan
+dilarang tokoh karangan sendiri. Kalau alatmu tidak bisa menerima
+referensi gambar, berhenti dan lapor Bos.

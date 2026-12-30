@@ -6,6 +6,13 @@ kanal ini.
 
 Yang wajib diikuti dari referensi itu:
 
+- Model tokoh WAJIB dari file gambar asli
+  `aset/tokoh/lembar-tokoh-utama.svg` yang dimasukkan sebagai
+  referensi gambar (image reference/input) ke alat generate tiap
+  adegan. Membaca cirinya lalu menggambar tokoh sendiri pakai kode
+  dari deskripsi itu DILARANG, hasilnya tokoh karangan, bukan model
+  kanal ini. Kalau alatmu tidak bisa menerima referensi gambar,
+  berhenti dan lapor Bos.
 - Tokoh benar-benar digambar ulang dan bergerak sebagai animasi:
   berjalan, berhenti, berpikir, menggaruk kepala, menunjuk, jempol.
   Bukan foto/gambar diam yang digerak-gerakkan.

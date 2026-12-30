@@ -43,10 +43,16 @@ tidak ada salah referensi.
    `referensi/animasi-referensi.html`. Ini satu-satunya referensi
    pola animasi. Ikuti polanya, buat lebih agresif dari contohnya,
    tetapi kamera tetap diam dan stabil.
-4. Buka `aset/tokoh/lembar-tokoh-utama.svg`. Ini satu-satunya
-   referensi foto tokoh. Tokoh digambar ulang sebagai animasi dari
-   referensi ini. Dilarang mengambil gambarnya lalu menggerak-
-   gerakkannya. Dilarang memakai tokoh lain.
+4. Unduh dan buka FILE GAMBAR ASLI `aset/tokoh/lembar-tokoh-utama.svg`.
+   Ini satu-satunya referensi model tokoh. File gambar itu WAJIB
+   dimasukkan sebagai referensi gambar (image reference/input) ke
+   alat generate gambar/video untuk setiap adegan. Membaca cirinya
+   dari deskripsi saja TIDAK CUKUP dan DILARANG. Dilarang menggambar
+   tokoh sendiri pakai kode (SVG/CSS/canvas/HTML) dari deskripsi,
+   dilarang tokoh karangan sendiri, dan dilarang mengambil gambarnya
+   lalu menggerak-gerakkannya sebagai foto diam. Kalau alatmu tidak
+   bisa menerima referensi gambar, BERHENTI dan lapor Bos, jangan
+   mengganti caranya sendiri.
 5. Buka file naskah tugas itu di folder `naskah/` persis seperti yang
    tertulis di daftar tugas. Ikuti tabel adegannya apa adanya:
    detik, nada narator, narasi persis, teks layar persis, pose dan
@@ -250,6 +256,20 @@ berdampingan dengan lembar tokoh dan frame video referensi:
 
 - Lembar tokoh di `aset/tokoh/` adalah REFERENSI identitas: wajah,
   rambut, kacamata, pakaian, warna, dan proporsi tokoh utama.
+- CARA MEMAKAI REFERENSI TOKOH (WAJIB, ini yang pernah salah):
+  unduh file gambar asli `aset/tokoh/lembar-tokoh-utama.svg` dari
+  repo, lalu masukkan file gambar itu sebagai referensi gambar
+  (image reference/input) ke alat generate gambar/video di setiap
+  adegan, supaya model yang keluar adalah model yang sama.
+  Membaca cirinya lalu menggambar tokoh sendiri dari deskripsi
+  bible itu DILARANG, termasuk menggambar pakai kode SVG, CSS,
+  canvas, HTML, atau Python. Tokoh karangan sendiri, seberapa pun
+  mirip cirinya, adalah GAGAL. Alasan supaya teks dan narasi persis
+  BUKAN alasan mengganti cara ini: teks layar ditambahkan setelah
+  visual jadi, narasi direkam terpisah, keduanya tidak mengharuskan
+  tokoh digambar pakai kode. Kalau alat generate yang kamu punya
+  tidak bisa menerima referensi gambar, BERHENTI dan lapor Bos
+  persis kendalanya. Jangan jalan terus dengan tokoh karangan.
 - DILARANG mengambil foto/gambar lembar tokoh itu lalu
   menggerak-gerakkannya, menggesernya, memperbesar-memperkecilnya,
   atau menganimasikan gambar diamnya sebagai hasil akhir.
@@ -259,7 +279,7 @@ berdampingan dengan lembar tokoh dan frame video referensi:
 - Hasil yang terlihat seperti foto digerak-gerakkan adalah GAGAL dan
   wajib dibuat ulang sebelum dilaporkan.
 - Kemiripan dengan referensi tetap dijaga: wajah, kacamata bulat
-  hitam, rambut hitam pendek, sweater biru toska, celana krem,
+  hitam, rambut hitam bervolume menyapu kanan, sweater biru toska, celana krem,
   sepatu oranye tidak berubah antar adegan dan antar video.
 
 ## 6B. Naskah dan arahan adegan (WAJIB)

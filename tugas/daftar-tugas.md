@@ -69,10 +69,16 @@ tidak ada salah referensi.
    `referensi/animasi-referensi.html`. Ini satu-satunya referensi
    pola animasi. Ikuti polanya, buat lebih agresif dari contohnya,
    tetapi kamera tetap diam dan stabil.
-4. Buka `aset/tokoh/lembar-tokoh-utama.svg`. Ini satu-satunya
-   referensi foto tokoh. Tokoh digambar ulang sebagai animasi dari
-   referensi ini. Dilarang mengambil gambarnya lalu menggerak-
-   gerakkannya. Dilarang memakai tokoh lain.
+4. Unduh dan buka FILE GAMBAR ASLI `aset/tokoh/lembar-tokoh-utama.svg`.
+   Ini satu-satunya referensi model tokoh. File gambar itu WAJIB
+   dimasukkan sebagai referensi gambar (image reference/input) ke
+   alat generate gambar/video untuk setiap adegan. Membaca cirinya
+   dari deskripsi saja TIDAK CUKUP dan DILARANG. Dilarang menggambar
+   tokoh sendiri pakai kode (SVG/CSS/canvas/HTML) dari deskripsi,
+   dilarang tokoh karangan sendiri, dan dilarang mengambil gambarnya
+   lalu menggerak-gerakkannya sebagai foto diam. Kalau alatmu tidak
+   bisa menerima referensi gambar, BERHENTI dan lapor Bos, jangan
+   mengganti caranya sendiri.
 5. Buka file naskah tugas itu di folder `naskah/` persis seperti yang
    tertulis di daftar tugas. Ikuti tabel adegannya apa adanya:
    detik, nada narator, narasi persis, teks layar persis, pose dan
