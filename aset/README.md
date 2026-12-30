@@ -4,7 +4,7 @@ Folder aset gambar untuk semua pengerja. Ambil aset dari sini supaya
 tokoh dan gaya visual sama persis di semua video.
 
 - `tokoh/` — lembar tokoh utama dan pose-pose tokoh.
-  Patokan utama: `tokoh/lembar-tokoh-utama.webp`.
+  Patokan utama: `tokoh/lembar-tokoh-utama.svg`.
 - `latar/` — background per kategori: sains biru muda, psikologi ungu
   muda, kesehatan hijau muda, umum kuning muda.
 - `ikon/` — ikon pendukung (otak, hati, atom, dan sejenisnya),
@@ -24,7 +24,7 @@ Aturan aset:
 
 | File | Sumber | Lisensi | Tanggal masuk |
 |---|---|---|---|
-| tokoh/lembar-tokoh-utama.webp | Dibuat sendiri dengan AI gambar | Milik sendiri | 2026-12-30 |
+| tokoh/lembar-tokoh-utama.svg | Dibuat sendiri dengan AI gambar | Milik sendiri | 2026-12-30 |
 
 ## Lembar tokoh adalah referensi, bukan bahan animasi
 
@@ -32,3 +32,9 @@ Lembar tokoh hanya patokan identitas tokoh utama. Dilarang mengambil
 gambarnya lalu menggerak-gerakkannya sebagai video. Setiap adegan
 digambar ulang/di-generate sebagai animasi baru mengikuti referensi
 itu, dengan pose dan ekspresi sesuai adegan.
+
+Model dan framing dari lembar tokoh ini wajib disamakan, bukan hanya
+warna bajunya: tokoh besar mengisi frame (65-80% tinggi frame),
+kepala besar chibi sekitar sepertiga tinggi badan, rambut bervolume
+menyapu ke kanan, mata besar, badan berisi, kaki tidak kurus,
+sepatu oranye utuh. Rincian dan syarat tolaknya di bible bagian 2A.

@@ -92,11 +92,14 @@ tidak ada salah referensi.
 Definisi "tokoh utama" selalu orang yang sama persis:
 
 - Laki-laki muda Indonesia, kulit sawo matang.
-- Rambut hitam pendek rapi.
+- Rambut hitam bervolume tebal, menyapu ke kanan.
 - Kacamata bulat hitam.
 - Sweater biru toska, celana krem, sepatu oranye.
-- Proporsi kartun sederhana, kepala agak besar, mata besar ekspresif.
-- Patokan visual: `aset/tokoh/lembar-tokoh-utama.webp`.
+- Proporsi chibi: kepala besar sekitar sepertiga tinggi badan,
+  rambut hitam bervolume menyapu ke kanan, mata besar ekspresif,
+  badan berisi, kaki tidak kurus, sepatu oranye utuh. Rincian dan
+  ukuran tokoh terhadap frame ada di bagian 2A.
+- Patokan visual: `aset/tokoh/lembar-tokoh-utama.svg`.
 - Ekspresi baku: senyum melambai, kaget, berpikir, menunjuk penonton,
   memegang kaca pembesar, jempol. Ekspresi lain boleh selama wajah,
   rambut, kacamata, dan pakaian tidak berubah.
@@ -114,6 +117,65 @@ Definisi "tokoh utama" selalu orang yang sama persis:
 Syarat tolak: wajah tokoh berubah jadi orang lain, kacamata hilang,
 warna sweater berubah, atau tokoh menjadi hewan.
 
+## 2A. Model tokoh dan framing (WAJIB, jangan salah tafsir)
+
+Ini koreksi dari hasil yang pernah gagal. Model dan framing di
+lembar tokoh serta video referensi adalah patokan ukuran, bukan
+sekadar patokan warna baju. Samakan ukuran tokoh terhadap frame
+seperti di referensi, jangan mengecilkan tokoh di tengah latar.
+
+Ukuran tokoh di frame:
+
+- Tokoh utama BESAR mengisi frame. Di adegan biasa tinggi tokoh
+  sekitar 65-80% tinggi frame vertikal, kepalanya dekat bagian atas
+  frame dan kakinya dekat bagian bawah. Tokoh tidak boleh tampil
+  kecil di tengah latar kosong.
+- Kalau adegan butuh dua tokoh, keduanya tetap besar dan terbaca
+  jelas. Jangan mengecilkan semua tokoh demi memuat latar.
+- Tokoh pendukung dewasa (ibu, ayah, dokter, guru) ukurannya
+  sebanding orang dewasa: tingginya sekitar 85-100% tinggi tokoh
+  utama. Ibu tidak boleh tampak kecil seperti anak.
+- Ruang kosong di sekeliling tokoh dijaga secukupnya untuk teks dan
+  elemen pendukung, bukan latar lebar yang membuat tokoh tenggelam.
+
+Proporsi model tokoh utama:
+
+- Kepala BESAR proporsi chibi: tinggi kepala sekitar sepertiga
+  tinggi badan tokoh. Kepala kecil proporsi orang dewasa realistis
+  itu SALAH untuk kanal ini.
+- Rambut hitam BERVOLUME tebal, menyapu ke kanan seperti di lembar
+  tokoh dan video referensi. Rambut tipis rata seperti topi itu
+  SALAH.
+- Mata BESAR dan ekspresif, alis dan mulut terbaca jelas dari jauh.
+  Mata kecil titik/garis itu SALAH.
+- Badan berisi sesuai lembar tokoh, lengan dan kaki tidak kurus
+  seperti lidi. Kaki kurus panjang itu SALAH.
+- Sepatu oranye digambar utuh: ada bentuk atas sepatu dan solnya,
+  ukurannya sebanding kaki. Sepatu yang hanya berupa garis oranye
+  itu SALAH.
+- Kacamata bulat hitam selalu ada dan ukurannya besar mengikuti
+  kepala.
+
+Latar dan teks:
+
+- Latar adalah ruangan/suasana BERDETAIL seperti video referensi:
+  dinding, lantai, pintu/jendela, furnitur, dan benda yang sesuai
+  cerita. Warna kategori (biru/ungu/hijau/kuning muda) adalah warna
+  dasar ruangan, BUKAN bidang warna polos kosong.
+- Teks layar SANGAT BESAR seperti video referensi: lebar teks
+  sekitar 80-90% lebar frame, huruf tebal, maksimal dua baris,
+  terbaca sekilas tanpa zoom. Teks kecil di pojok itu SALAH.
+
+Syarat tolak sendiri sebelum lapor, periksa frame hasilmu
+berdampingan dengan lembar tokoh dan frame video referensi:
+
+- Tokoh utama kecil di tengah latar kosong: TOLAK, besarkan.
+- Kepala kecil, rambut tipis seperti topi, mata kecil: TOLAK.
+- Kaki kurus seperti lidi, sepatu cuma garis oranye: TOLAK.
+- Tokoh pendukung dewasa tampak seperti anak: TOLAK.
+- Latar bidang warna polos tanpa detail ruangan: TOLAK.
+- Teks tidak sangat besar dan tidak terbaca sekilas: TOLAK.
+
 ## 3. Gaya visual (WAJIB)
 
 - Animasi 2D sederhana, flat vector, garis tepi tebal bersih, warna
@@ -121,7 +183,11 @@ warna sweater berubah, atau tokoh menjadi hewan.
 - Warna khas kanal: biru toska, krem, oranye sebagai aksen.
 - Warna latar per kategori: sains biru muda, psikologi ungu muda,
   kesehatan hijau muda, fakta umum kuning muda.
-- Latar sederhana, satu ruangan/suasana per adegan, tidak ramai.
+- Latar satu ruangan/suasana per adegan yang BERDETAIL (dinding,
+  lantai, pintu/jendela, furnitur, benda sesuai cerita). Warna
+  kategori adalah warna dasar ruangan, bukan bidang polos kosong.
+  Detail secukupnya, jangan sampai menenggelamkan tokoh yang besar
+  mengisi frame (lihat bagian 2A).
 - Gerakan ringan saja: tokoh bergeser, membesar-mengecil, berkedip,
   benda muncul dengan efek pop, panah/lingkaran penanda, transisi geser.
 - Dilarang memakai gambar, musik, atau klip orang lain tanpa lisensi
@@ -130,7 +196,9 @@ warna sweater berubah, atau tokoh menjadi hewan.
 ## 4. Teks di layar (WAJIB)
 
 - Maksimal 7 kata per tampilan teks.
-- Huruf tebal, besar, kontras tinggi terhadap latar.
+- Huruf tebal, SANGAT BESAR (lebar teks sekitar 80-90% lebar
+  frame, maksimal dua baris), kontras tinggi terhadap latar,
+  terbaca sekilas tanpa zoom.
 - Teks muncul mengikuti narasi, kata kunci boleh diberi warna oranye.
 - Teks tidak boleh menutupi wajah tokoh utama.
 - Jaga area aman: jangan taruh teks di tepi bawah tempat caption dan

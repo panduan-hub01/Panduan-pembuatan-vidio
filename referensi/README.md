@@ -11,8 +11,16 @@ Yang wajib diikuti dari referensi itu:
   Bukan foto/gambar diam yang digerak-gerakkan.
 - Ekspresi wajah berubah tiap adegan: bingung, mikir, kaget, senang,
   puas.
-- Teks besar di atas, muncul mengikuti narasi, satu gagasan per
-  adegan.
+- Tokoh BESAR mengisi frame seperti di video ini: tinggi tokoh
+  sekitar 65-80% tinggi frame. Kepala besar proporsi chibi sekitar
+  sepertiga tinggi badan, rambut bervolume menyapu ke kanan, mata
+  besar, badan berisi, kaki tidak kurus, sepatu oranye utuh bukan
+  garis. Tokoh pendukung dewasa sebanding, tidak kecil seperti
+  anak. Rincian lengkap di bible bagian 2A.
+- Latar ruangan BERDETAIL (dinding, lantai, furnitur, benda
+  cerita), bukan bidang warna polos kosong.
+- Teks SANGAT BESAR di atas, lebar sekitar 80-90% frame, muncul
+  mengikuti narasi, satu gagasan per adegan.
 - Elemen pendukung muncul sesuai cerita: tanda tanya, balon pikiran
   berisi benda yang dicari, buku bab lama/bab baru, laci, papan
   perbandingan dua jalur.
