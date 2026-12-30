@@ -165,6 +165,21 @@ menebak:
 - Anggota dilarang mengubah, memanjangkan, atau menggabungkan adegan
   sendiri. Kalau arahan naskah kurang jelas, berhenti dan tanya Bos.
 
+## 6C. Kamera tenang (WAJIB)
+
+- Kamera pada dasarnya DIAM dan stabil di tiap adegan. Tokoh yang
+  bergerak di dalam frame, bukan kamera yang mengejar tokoh.
+- DILARANG kamera mengikuti objek terus-menerus, bergoyang, atau
+  bergerak tanpa alasan. Itu membuat video terasa tidak bagus dan
+  melelahkan ditonton.
+- Gerakan kamera hanya sesekali dan bertujuan jelas: zoom pelan
+  untuk penekanan, atau geser sekali saat pindah adegan. Maksimal
+  satu gerakan kamera per adegan.
+- Pergantian adegan memakai potongan (cut) yang bersih, bukan
+  kamera melayang mengikuti tokoh ke adegan berikutnya.
+- Di naskah, arahan kamera ditulis per adegan. Kalau tidak ditulis,
+  artinya kamera diam.
+
 ## 7. Suara dan musik (WAJIB)
 
 - Satu narator tetap, nada ramah dan JELAS, kecepatan
