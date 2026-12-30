@@ -113,3 +113,27 @@ Format menulis tugas baru (hanya setelah Bos memerintahkan):
   sendiri apa adanya. Dilarang posting tanpa perintah Bos.
 - Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
   Bos memeriksa dan memerintahkan posting.
+
+## Tugas Video 4 — Baru Kenalan, Namanya Langsung Lupa?
+
+- Status: belum
+- Penanggung jawab: -
+- Baca dulu: `panduan/panduan-pembuatan-video.md`, `aset/README.md`,
+  `naskah/video-04-tips-ingat-nama.md`
+- Langkah:
+  1. Buat video vertikal 9:16, durasi sekitar 50 detik, persis
+     mengikuti tabel adegan di naskah video 04, termasuk nada
+     narator tiap adegan.
+  2. Tokoh digambar ulang sebagai animasi dari referensi
+     `aset/tokoh/lembar-tokoh-utama.svg`, latar
+     `aset/latar/latar-psikologi.svg`. Dilarang menggerakkan foto.
+  3. Narator excited dan ekspresif. Hanya narator yang bicara.
+  4. Teks layar persis seperti kolom teks di naskah, muncul pop
+     mengikuti kata kunci.
+  5. Periksa sendiri: wajah tokoh konsisten, ekspresi berubah tiap
+     adegan, teks terbaca, suara jelas dan tidak datar, durasi
+     30-60 detik.
+- Hasil yang dilaporkan: file video jadi beserta hasil pemeriksaan
+  sendiri apa adanya. Dilarang posting tanpa perintah Bos.
+- Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
+  Bos memeriksa dan memerintahkan posting.
