@@ -19,6 +19,8 @@ perlu penjelasan ulang.
   dua pengerja membuat fakta yang sama.
 - `riset/tabel-riset-hook.md` — tabel hasil riset hook dan hasil video.
 - `naskah/` — naskah tiap video yang sudah disetujui.
+- `tugas/daftar-tugas.md` — daftar tugas bernomor. Bos cukup
+  memerintahkan "buka kitab panduan, kerjakan tugas nomor X".
 
 ## Aturan paling penting
 
