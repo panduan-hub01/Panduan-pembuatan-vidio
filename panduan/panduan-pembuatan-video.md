@@ -17,6 +17,14 @@ Dilarang menebak. Dilarang mengarang fakta. Dilarang asal jadi.
 - Perubahan konsep hanya berlaku setelah Bos menyetujui DAN panduan ini
   diperbarui di repo.
 
+## 0A. Pembagian peran (WAJIB)
+
+- Bos/Muse utama mengurus kitab panduan, riset hook, daftar tugas,
+  topik, naskah, pemeriksaan hasil, dan keputusan posting.
+- Anggota/anak buah hanya membuat video sesuai tugas dan naskah yang
+  sudah disetujui. Anggota dilarang mengubah panduan, daftar tugas,
+  topik, atau naskah, dan dilarang posting tanpa perintah Bos.
+
 ## 1. Konsep kanal (WAJIB)
 
 - Satu konten yang sama diposting ke YouTube Shorts, Facebook Reels,

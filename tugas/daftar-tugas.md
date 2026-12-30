@@ -39,6 +39,16 @@ Format menulis tugas baru (hanya setelah Bos memerintahkan):
 
 ---
 
+## Pembagian peran
+
+- Bos/Muse utama: mengurus kitab panduan ini, meriset hook, mereset
+  dan menulis daftar tugas, menentukan topik dan naskah, memeriksa
+  hasil, dan memutuskan posting.
+- Anggota/anak buah: HANYA membuat video sesuai tugas nomor yang
+  diperintahkan dan naskah yang sudah disetujui. Anggota dilarang
+  meriset hook sendiri, mengubah panduan, mengubah daftar tugas,
+  mengganti topik/naskah, atau posting tanpa perintah Bos.
+
 ## Daftar tugas saat ini
 
 (Kosong. Belum ada tugas. Menunggu perintah Bos.)
