@@ -25,6 +25,52 @@ Dilarang menebak. Dilarang mengarang fakta. Dilarang asal jadi.
   sudah disetujui. Anggota dilarang mengubah panduan, daftar tugas,
   topik, atau naskah, dan dilarang posting tanpa perintah Bos.
 
+## ALUR KERJA PEMBUAT VIDEO (WAJIB, URUT, TIDAK BOLEH LONCAT)
+
+Setiap kali diperintah membuat video nomor berapa pun, lakukan
+langkah-langkah ini berurutan. Jangan mulai membuat video sebelum
+semua langkah baca selesai. Ini supaya tidak ada salah tafsir dan
+tidak ada salah referensi.
+
+1. Buka `tugas/daftar-tugas.md`, cari tugas dengan nomor yang
+   diperintahkan. Catat judulnya dan nama file naskahnya. Kalau nomor
+   itu tidak ada di daftar, BERHENTI dan tanya Bos. Jangan mengarang
+   tugas sendiri.
+2. Buka dan baca `panduan/panduan-pembuatan-video.md` sampai habis.
+   Ini aturan utama: konsep narator + adegan + teks, tokoh, kamera
+   diam stabil, narator excited, larangan menggerakkan foto.
+3. Buka `referensi/README.md`, lalu tonton video di
+   `referensi/animasi-referensi.html`. Ini satu-satunya referensi
+   pola animasi. Ikuti polanya, buat lebih agresif dari contohnya,
+   tetapi kamera tetap diam dan stabil.
+4. Buka `aset/tokoh/lembar-tokoh-utama.svg`. Ini satu-satunya
+   referensi foto tokoh. Tokoh digambar ulang sebagai animasi dari
+   referensi ini. Dilarang mengambil gambarnya lalu menggerak-
+   gerakkannya. Dilarang memakai tokoh lain.
+5. Buka file naskah tugas itu di folder `naskah/` persis seperti yang
+   tertulis di daftar tugas. Ikuti tabel adegannya apa adanya:
+   detik, nada narator, narasi persis, teks layar persis, pose dan
+   ekspresi. Jangan mengubah, memanjangkan, atau menggabungkan
+   adegan sendiri.
+6. Ambil latar dari `aset/latar/` sesuai kategori di naskah, ikon
+   dari `aset/ikon/` bila perlu. Jangan memakai latar atau ikon dari
+   luar repo.
+7. Buat videonya: vertikal 9:16, durasi sesuai naskah (30-60 detik),
+   adegan 3-5 detik, ekspresi berubah tiap adegan, kamera diam dan
+   stabil, teks pop mengikuti kata kunci, hanya narator yang bicara
+   dan wajib excited.
+8. Periksa sendiri sebelum lapor: wajah tokoh konsisten dengan
+   referensi foto, pola animasi sesuai referensi video, kamera tidak
+   mengikuti objek terus, teks terbaca, suara tidak datar, durasi
+   benar. Kalau ada yang meleset, perbaiki dulu, jangan dilapor
+   sebagai selesai.
+9. Laporkan hasil apa adanya ke Bos: file video jadi beserta hasil
+   pemeriksaan sendiri. BERHENTI di sini. Dilarang posting sebelum
+   Bos memeriksa dan memerintahkan posting.
+10. Kalau ada langkah yang tidak bisa dilakukan atau file tidak
+    ditemukan, BERHENTI dan laporkan persis yang gagal. Jangan
+    mengganti referensi, naskah, atau aturan dengan karangan sendiri.
+
 ## 1. Konsep kanal (WAJIB)
 
 - Satu konten yang sama diposting ke YouTube Shorts, Facebook Reels,
