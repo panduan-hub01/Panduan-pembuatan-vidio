@@ -122,10 +122,35 @@ warna sweater berubah, atau tokoh menjadi hewan.
   produksi. Panduan ini mengatur bentuk dan aturannya, bukan isi
   naskahnya.
 
+## 6A. Tokoh digambar ulang sebagai animasi (WAJIB)
+
+- Lembar tokoh di `aset/tokoh/` adalah REFERENSI identitas: wajah,
+  rambut, kacamata, pakaian, warna, dan proporsi tokoh utama.
+- DILARANG mengambil foto/gambar lembar tokoh itu lalu
+  menggerak-gerakkannya, menggesernya, memperbesar-memperkecilnya,
+  atau menganimasikan gambar diamnya sebagai hasil akhir.
+- Setiap adegan WAJIB digambar ulang/di-generate sebagai animasi
+  baru: tokoh berpose dan bergerak sesuai adegan, dengan ekspresi
+  wajah yang berubah mengikuti narasi.
+- Hasil yang terlihat seperti foto digerak-gerakkan adalah GAGAL dan
+  wajib dibuat ulang sebelum dilaporkan.
+- Kemiripan dengan referensi tetap dijaga: wajah, kacamata bulat
+  hitam, rambut hitam pendek, sweater biru toska, celana krem,
+  sepatu oranye tidak berubah antar adegan dan antar video.
+
 ## 7. Suara dan musik (WAJIB)
 
-- Satu narator tetap, nada ramah, jelas, agak bersemangat, kecepatan
+- Satu narator tetap, nada ramah dan JELAS, kecepatan
   bicara sedang. Sekitar 130-150 kata per menit.
+- Narator WAJIB excited dan ekspresif, seperti teman yang semangat
+  bercerita: intonasi naik-turun, penekanan pada kata kunci dan
+  punchline, jeda kecil sebelum kejutan, tempo hidup. DILARANG
+  datar, monoton, seperti membaca pengumuman atau robot.
+- Hook 3 detik pertama dibacakan paling bersemangat. Bagian lucu
+  dibacakan dengan nada geli/tertawa kecil, bagian fakta mengejutkan
+  dengan nada takjub.
+- Kalau suara hasil generate terdengar datar, WAJIB generate ulang
+  dengan arahan ekspresi yang lebih kuat sebelum dilaporkan.
 - Musik latar instrumental ringan, volume jauh di bawah suara narator.
 - Efek suara kecil boleh: pop, ding, whoosh transisi. Tidak ramai.
 

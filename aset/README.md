@@ -25,3 +25,10 @@ Aturan aset:
 | File | Sumber | Lisensi | Tanggal masuk |
 |---|---|---|---|
 | tokoh/lembar-tokoh-utama.webp | Dibuat sendiri dengan AI gambar | Milik sendiri | 2026-12-30 |
+
+## Lembar tokoh adalah referensi, bukan bahan animasi
+
+Lembar tokoh hanya patokan identitas tokoh utama. Dilarang mengambil
+gambarnya lalu menggerak-gerakkannya sebagai video. Setiap adegan
+digambar ulang/di-generate sebagai animasi baru mengikuti referensi
+itu, dengan pose dan ekspresi sesuai adegan.
