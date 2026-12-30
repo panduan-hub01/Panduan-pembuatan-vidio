@@ -294,20 +294,59 @@ menebak:
 - Di naskah, arahan kamera ditulis per adegan. Kalau tidak ditulis,
   artinya kamera diam.
 
-## 7. Suara dan musik (WAJIB)
+## 7. Suara narator dan musik (WAJIB)
 
-- Satu narator tetap, nada ramah dan JELAS, kecepatan
-  bicara sedang. Sekitar 130-150 kata per menit.
-- Narator WAJIB excited dan ekspresif, seperti teman yang semangat
-  bercerita: intonasi naik-turun, penekanan pada kata kunci dan
-  punchline, jeda kecil sebelum kejutan, tempo hidup. DILARANG
-  datar, monoton, seperti membaca pengumuman atau robot.
-- Hook 3 detik pertama dibacakan paling bersemangat. Bagian lucu
-  dibacakan dengan nada geli/tertawa kecil, bagian fakta mengejutkan
-  dengan nada takjub.
-- Kalau suara hasil generate terdengar datar, WAJIB generate ulang
-  dengan arahan ekspresi yang lebih kuat sebelum dilaporkan.
-- Musik latar instrumental ringan, volume jauh di bawah suara narator.
+Narator adalah separuh nyawa video ini. Hasil yang pernah gagal:
+narator terdengar LEMAH, pelan, dan tidak excited saat bercerita,
+seperti membaca dongeng sebelum tidur. Itu GAGAL dan wajib dibuat
+ulang, bukan dilaporkan.
+
+Standar suara yang benar:
+
+- Energi 8 dari 10 dari detik pertama sampai akhir. Seperti teman
+  yang tidak sabar menceritakan kejadian lucu: suara tersenyum,
+  intonasi naik-turun lebar, kata kunci dan punchline DITEKAN,
+  jeda sepersekian detik sebelum kejutan, lalu meledak lagi.
+- Tempo HIDUP dan agak cepat, sekitar 155-175 kata per menit.
+  Dilarang tempo lambat, mendayu, atau jeda panjang antar kalimat.
+  Kalimat pendek-pendek, langsung ke poin, sering menyapa penonton
+  ("kamu pasti pernah", "nah, ini dia").
+- Hook 3 detik pertama adalah bagian PALING bersemangat dan paling
+  keras tekanannya. Bukan pembuka pelan yang baru semangat di
+  tengah.
+- Nada berubah mengikuti adegan sesuai kolom nada di naskah:
+  semangat, penasaran, takjub, geli, hangat. Bagian lucu ada geli
+  atau tawa kecilnya, bagian mengejutkan ada takjubnya. Satu nada
+  yang sama dari awal sampai akhir itu SALAH.
+- Dilarang terdengar seperti: membaca pengumuman, berita, ceramah,
+  dongeng sebelum tidur, atau robot text-to-speech datar.
+
+Arahan suara baku, WAJIB dipakai persis saat generate suara
+(sesuaikan nada per adegan dari naskah):
+
+> Suara laki-laki Indonesia muda, sangat excited dan ekspresif
+> seperti teman semangat bercerita, energi tinggi, tempo agak
+> cepat, intonasi naik-turun lebar, tersenyum saat bicara,
+> penekanan kuat pada kata kunci, jeda singkat sebelum punchline,
+> tidak datar, tidak pelan, tidak seperti membaca berita.
+
+Penulisan naskah untuk mendukung suara excited:
+
+- Kalimat narasi pendek, maksimal sekitar 12 kata per kalimat.
+- Kata yang harus ditekan ditulis dengan huruf kapital di naskah,
+  contoh: "Sudah JATUH, baru dibilang AWAS."
+- Tanda seru dan titik tiga dipakai untuk menandai ledakan dan
+  jeda sebelum kejutan, secukupnya.
+- Hindari kalimat panjang beranak-pinak; itu yang membuat narator
+  terdengar lemah dan mengantuk.
+
+Uji tolak sendiri sebelum lapor: dengarkan hasil suara tanpa
+melihat gambar. Kalau terdengar lemah, pelan, datar, atau seperti
+membaca, WAJIB generate ulang dengan arahan di atas sebelum
+dilaporkan. Jangan melaporkan suara lemah sebagai selesai.
+
+- Musik latar instrumental ringan, volume jauh di bawah suara
+  narator, tidak menenggelamkan tekanan kata kunci.
 - Efek suara kecil boleh: pop, ding, whoosh transisi. Tidak ramai.
 
 ## 8. Alur kerja (WAJIB, tidak boleh loncat)

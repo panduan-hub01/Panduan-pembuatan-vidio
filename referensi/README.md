@@ -38,7 +38,10 @@ Yang wajib ditingkatkan dari referensi ini:
 - Referensi ini masih terlalu soft. Buat LEBIH AGRESIF dan hidup:
   gerakan tokoh lebih tegas dan cepat, ekspresi lebih besar,
   transisi dan pop teks lebih berani, kamera tetap diam dan
-  stabil, elemen pendukung muncul lebih mencolok, narator lebih
-  excited dan ekspresif.
+  stabil, elemen pendukung muncul lebih mencolok, narator jauh lebih excited: energi 8/10, tempo agak cepat
+  155-175 kata per menit, intonasi naik-turun lebar, kata kunci
+  ditekan. Narator lemah/pelan/datar seperti membaca dongeng itu
+  GAGAL, wajib generate ulang. Arahan suara bakunya di bible
+  bagian 7.
 - Agresif artinya energik dan menarik, bukan kasar, bukan berisik,
   dan tidak mengorbankan kejelasan cerita.

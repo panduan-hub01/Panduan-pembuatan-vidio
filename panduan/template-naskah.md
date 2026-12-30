@@ -14,13 +14,13 @@ video. Naskah diajukan ke Bos dan hanya diproduksi setelah disetujui.
 
 ## Adegan
 
-| Detik | Narasi (kalimat persis yang dibacakan) | Teks di layar (maks 7 kata) | Gambar adegan |
-|---|---|---|---|
-| 0-3 | <hook> | <teks hook> | <visual detik pertama> |
-| 3-12 | <kalimat isi 1> | <teks> | <adegan> |
-| 12-24 | <kalimat isi 2> | <teks> | <adegan> |
-| 24-38 | <kalimat isi 3> | <teks> | <adegan> |
-| 38-45 | <kesimpulan + ajakan follow> | <teks> | <adegan penutup> |
+| Detik | Nada narator | Narasi persis (kata ditekan = HURUF KAPITAL) | Teks di layar (maks 7 kata) | Pose, ekspresi, kamera, elemen |
+|---|---|---|---|---|
+| 0-3 | semangat | <hook> | <teks hook> | <visual detik pertama> |
+| 3-12 | penasaran | <kalimat isi 1> | <teks> | <adegan> |
+| 12-24 | takjub | <kalimat isi 2> | <teks> | <adegan> |
+| 24-38 | geli | <kalimat isi 3> | <teks> | <adegan> |
+| 38-45 | semangat | <kesimpulan + ajakan follow> | <teks> | <adegan penutup> |
 
 ## Posting
 
@@ -38,3 +38,10 @@ video. Naskah diajukan ke Bos dan hanya diproduksi setelah disetujui.
 - Share: <jumlah>
 - Views 24 jam: <jumlah per platform>
 ```
+
+Narasi ditulis kalimat pendek (maksimal sekitar 12 kata), kata yang
+ditekan dengan HURUF KAPITAL, tanda seru/titik tiga untuk ledakan dan
+jeda sebelum kejutan. Suara digenerate dengan arahan suara baku di
+bible bagian 7: excited energi 8/10, tempo 155-175 kata per menit,
+tidak lemah, tidak datar, tidak seperti membaca berita. Suara lemah
+wajib generate ulang sebelum dilaporkan.
