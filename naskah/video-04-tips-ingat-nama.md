@@ -7,7 +7,7 @@
 - Tips utama: ulangi nama orang tiga kali dalam obrolan, plus
   bayangkan namanya menempel pada ciri wajahnya.
 - Arahan umum: tiap adegan 3-5 detik, pose dan ekspresi tokoh
-  berubah tiap adegan, kamera zoom/geser bergantian, teks muncul
+  berubah tiap adegan, kamera diam dan stabil, zoom hanya sekali untuk penekanan, teks muncul
   pop mengikuti kata kunci narator. Tokoh digambar ulang sebagai
   animasi dari referensi lembar tokoh, dilarang menggerakkan foto.
 

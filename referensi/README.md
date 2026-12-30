@@ -29,8 +29,8 @@ Yang wajib ditingkatkan dari referensi ini:
 
 - Referensi ini masih terlalu soft. Buat LEBIH AGRESIF dan hidup:
   gerakan tokoh lebih tegas dan cepat, ekspresi lebih besar,
-  transisi dan pop teks lebih berani, kamera lebih sering
-  zoom/geser, elemen pendukung muncul lebih mencolok, narator lebih
+  transisi dan pop teks lebih berani, kamera tetap diam dan
+  stabil, elemen pendukung muncul lebih mencolok, narator lebih
   excited dan ekspresif.
 - Agresif artinya energik dan menarik, bukan kasar, bukan berisik,
   dan tidak mengorbankan kejelasan cerita.

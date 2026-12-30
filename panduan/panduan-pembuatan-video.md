@@ -131,7 +131,7 @@ warna sweater berubah, atau tokoh menjadi hewan.
   wajib sama.
 - Referensi itu masih terlalu soft. Hasilmu WAJIB lebih agresif dan
   hidup: gerakan lebih tegas, ekspresi lebih besar, transisi dan
-  pop teks lebih berani, kamera lebih sering zoom/geser, narator
+  pop teks lebih berani, kamera tetap diam dan stabil, narator
   lebih excited. Agresif artinya energik, bukan kasar/berisik.
 
 - Lembar tokoh di `aset/tokoh/` adalah REFERENSI identitas: wajah,
