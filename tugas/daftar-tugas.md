@@ -270,7 +270,7 @@ tidak ada salah referensi.
      mengikuti tabel adegan naskah, termasuk nada narator dan kata
      HURUF KAPITAL yang ditekan. Buat lebih agresif dari referensi,
      kamera diam dan stabil.
-  2. Tokoh besar mengisi frame 65-80% tinggi frame, kepala besar
+  2. Tokoh dominan sesuai kebutuhan adegan (bible bagian 2A), kepala besar
      chibi, rambut bervolume menyapu kanan, mata besar, latar warung
      berdetail, teks sangat besar (bible bagian 2A). Tokoh digambar
      ulang sebagai animasi dari referensi lembar tokoh. Dilarang
@@ -301,7 +301,7 @@ tidak ada salah referensi.
   2. File gambar asli lembar tokoh WAJIB dimasukkan sebagai
      referensi gambar ke alat generate tiap adegan. Dilarang
      menggambar tokoh pakai kode dari deskripsi. Tokoh besar
-     mengisi frame 65-80%, kepala besar chibi, latar berdetail,
+     dominan sesuai kebutuhan adegan (bible 2A), kepala besar chibi, latar berdetail,
      teks sangat besar (bible bagian 2A).
   3. Narator excited energi 8/10 dengan arahan suara baku bible
      bagian 7. Hanya narator yang bicara. Suara lemah wajib
@@ -327,7 +327,7 @@ tidak ada salah referensi.
   2. File gambar asli lembar tokoh WAJIB dimasukkan sebagai
      referensi gambar ke alat generate tiap adegan. Dilarang
      menggambar tokoh pakai kode dari deskripsi. Tokoh besar
-     mengisi frame 65-80%, kepala besar chibi, latar berdetail,
+     dominan sesuai kebutuhan adegan (bible 2A), kepala besar chibi, latar berdetail,
      teks sangat besar (bible bagian 2A).
   3. Narator excited energi 8/10 dengan arahan suara baku bible
      bagian 7. Hanya narator yang bicara. Suara lemah wajib

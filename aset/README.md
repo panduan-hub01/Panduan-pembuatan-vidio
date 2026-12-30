@@ -34,7 +34,7 @@ digambar ulang/di-generate sebagai animasi baru mengikuti referensi
 itu, dengan pose dan ekspresi sesuai adegan.
 
 Model dan framing dari lembar tokoh ini wajib disamakan, bukan hanya
-warna bajunya: tokoh besar mengisi frame (65-80% tinggi frame),
+warna bajunya: tokoh dominan sesuai kebutuhan adegan (bible bagian 2A),
 kepala besar chibi sekitar sepertiga tinggi badan, rambut bervolume
 menyapu ke kanan, mata besar, badan berisi, kaki tidak kurus,
 sepatu oranye utuh. Rincian dan syarat tolaknya di bible bagian 2A.

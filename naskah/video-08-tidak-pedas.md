@@ -5,7 +5,7 @@
 - Konsep: narator excited energi 8/10 + adegan + teks sangat besar. Tokoh tidak bicara.
 - Hook terpilih: "TIDAK PEDAS, katanya. Keringatnya sudah BANJIR!"
 - Catatan: humor observasi sehari-hari, bukan klaim ilmiah, tidak memerlukan sumber fakta.
-- Arahan umum: ikuti alur kerja pembuat video di README/bible. Tokoh besar mengisi frame 65-80% tinggi frame, kepala besar chibi, rambut bervolume menyapu kanan, mata besar, latar warung makan berdetail bukan bidang kosong, teks lebar 80-90% frame. Adegan 3-5 detik, ekspresi berubah tiap adegan, kamera diam stabil. Kata HURUF KAPITAL ditekan narator. Suara digenerate dengan arahan suara baku bible bagian 7; suara lemah/pelan/datar wajib generate ulang. Tokoh digambar ulang sebagai animasi dari referensi, dilarang menggerakkan foto. Tonton referensi di `referensi/animasi-referensi.html`, buat lebih agresif dari contohnya.
+- Arahan umum: ikuti alur kerja pembuat video di README/bible. Tokoh dominan sesuai kebutuhan adegan (bible bagian 2A), kepala besar chibi, rambut bervolume menyapu kanan, mata besar, latar warung makan berdetail bukan bidang kosong, teks lebar 80-90% frame. Adegan 3-5 detik, ekspresi berubah tiap adegan, kamera diam stabil. Kata HURUF KAPITAL ditekan narator. Suara digenerate dengan arahan suara baku bible bagian 7; suara lemah/pelan/datar wajib generate ulang. Tokoh digambar ulang sebagai animasi dari referensi, dilarang menggerakkan foto. Tonton referensi di `referensi/animasi-referensi.html`, buat lebih agresif dari contohnya.
 
 | Detik | Nada narator | Narasi persis | Teks layar | Pose, ekspresi, kamera, elemen |
 | --- | --- | --- | --- | --- |

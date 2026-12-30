@@ -132,15 +132,31 @@ seperti di referensi, jangan mengecilkan tokoh di tengah latar.
 
 Ukuran tokoh di frame:
 
-- Tokoh utama BESAR mengisi frame. Di adegan biasa tinggi tokoh
-  sekitar 65-80% tinggi frame vertikal, kepalanya dekat bagian atas
-  frame dan kakinya dekat bagian bawah. Tokoh tidak boleh tampil
-  kecil di tengah latar kosong.
-- Kalau adegan butuh dua tokoh, keduanya tetap besar dan terbaca
-  jelas. Jangan mengecilkan semua tokoh demi memuat latar.
+Angka persen BUKAN harga mati. Ukuran tokoh mengikuti KEBUTUHAN
+adegan, dengan satu prinsip: tokoh utama selalu DOMINAN dan terbaca
+jelas, tidak pernah kecil tenggelam di latar kosong. Patokannya:
+
+- Adegan tokoh tunggal (paling sering): tokoh besar, tinggi sekitar
+  65-80% tinggi frame. Ini patokan awal, bukan kewajiban persis.
+- Close-up wajah/ekspresi: boleh lebih besar lagi, wajah mengisi
+  sebagian besar frame, badan boleh terpotong. Dipakai saat
+  punchline ekspresi, misalnya wajah memerah kepedasan.
+- Adegan dua tokoh atau tokoh dengan benda besar (kulkas, antrean,
+  meja warung): tokoh boleh lebih kecil dari patokan, sekitar
+  45-65% tinggi frame, asal wajah dan ekspresinya tetap terbaca
+  jelas dan tokoh tidak tenggelam di latar.
+- Adegan pembuka tempat (establishing): boleh paling lebar, tokoh
+  sekitar 35-50% tinggi frame, maksimal satu adegan pendek, lalu
+  kembali ke ukuran dominan. Jangan memakai ukuran lebar ini untuk
+  seluruh video.
+- Yang DILARANG bukan angkanya, melainkan hasilnya: tokoh kecil di
+  tengah latar kosong, ekspresi tidak terbaca, dan ruang kosong
+  mendominasi frame tanpa alasan cerita. Kalau ragu, pilih yang
+  lebih besar.
 - Tokoh pendukung dewasa (ibu, ayah, dokter, guru) ukurannya
-  sebanding orang dewasa: tingginya sekitar 85-100% tinggi tokoh
-  utama. Ibu tidak boleh tampak kecil seperti anak.
+  sebanding orang dewasa terhadap tokoh utama di adegan yang sama:
+  tingginya sekitar 85-100% tinggi tokoh utama. Ibu tidak boleh
+  tampak kecil seperti anak.
 - Ruang kosong di sekeliling tokoh dijaga secukupnya untuk teks dan
   elemen pendukung, bukan latar lebar yang membuat tokoh tenggelam.
 

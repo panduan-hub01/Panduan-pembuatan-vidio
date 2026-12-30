@@ -18,8 +18,8 @@ Yang wajib diikuti dari referensi itu:
   Bukan foto/gambar diam yang digerak-gerakkan.
 - Ekspresi wajah berubah tiap adegan: bingung, mikir, kaget, senang,
   puas.
-- Tokoh BESAR mengisi frame seperti di video ini: tinggi tokoh
-  sekitar 65-80% tinggi frame. Kepala besar proporsi chibi sekitar
+- Tokoh BESAR mengisi frame seperti di video ini: ukuran tokoh mengikuti kebutuhan adegan
+  (bible bagian 2A), tokoh selalu dominan. Kepala besar proporsi chibi sekitar
   sepertiga tinggi badan, rambut bervolume menyapu ke kanan, mata
   besar, badan berisi, kaki tidak kurus, sepatu oranye utuh bukan
   garis. Tokoh pendukung dewasa sebanding, tidak kecil seperti
