@@ -138,6 +138,30 @@ warna sweater berubah, atau tokoh menjadi hewan.
   hitam, rambut hitam pendek, sweater biru toska, celana krem,
   sepatu oranye tidak berubah antar adegan dan antar video.
 
+## 6B. Anti-monoton: naskah dan adegan kompleks (WAJIB)
+
+- DILARANG satu kondisi/adegan yang sama bertahan terlalu lama.
+  Visual WAJIB berubah minimal tiap 3-5 detik: ganti pose, ekspresi,
+  sudut kamera (zoom in/out, geser), latar, atau munculkan elemen
+  baru (ikon, tanda tanya, balon pikiran, efek gerak).
+- Setiap kalimat narasi punya gerakan visualnya sendiri. Tokoh tidak
+  boleh diam membeku sementara narator bicara panjang.
+- Naskah ditulis berlapis, bukan satu fakta lurus: hook, pertanyaan,
+  fakta utama, fakta selipan, contoh sehari-hari yang lucu/relate,
+  lalu penutup. Tiap lapisan ganti adegan.
+- Ekspresi tokoh berubah mengikuti isi: kaget, bingung, mikir,
+  takjub, tertawa, puas. Satu ekspresi untuk seluruh video = GAGAL.
+- Teks layar muncul dengan animasi pop/geser mengikuti kata kunci
+  narator, bukan diam dari awal sampai akhir adegan.
+- Narator bervariasi mengikuti lapisan naskah: semangat di hook,
+  penasaran di pertanyaan, takjub di fakta, geli di bagian lucu,
+  hangat di penutup. Kecepatan dan intonasi berubah-ubah, tidak
+  satu nada untuk seluruh video.
+- Tambahkan efek suara kecil seperlunya (pop, whoosh, ding) pada
+  pergantian adegan supaya ritmenya hidup, tanpa menutupi narator.
+- Pemeriksaan sebelum lapor: tonton tanpa suara, kalau ada 5 detik
+  yang gambarnya terasa sama, adegan itu wajib dipecah/diganti.
+
 ## 7. Suara dan musik (WAJIB)
 
 - Satu narator tetap, nada ramah dan JELAS, kecepatan
