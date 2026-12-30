@@ -9,3 +9,4 @@ Status yang sah: `ide`, `diajukan`, `naskah`, `produksi`,
 | Tanggal | Topik | Kategori | Status | Pengerja | Sumber fakta | Tautan posting |
 |---|---|---|---|---|---|---|
 | | | | ide | | | |
+| 1 | Kenapa menguap itu menular | psikologi | naskah | naskah/video-01-menguap-menular.md | - |

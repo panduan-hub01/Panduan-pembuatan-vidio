@@ -51,4 +51,23 @@ Format menulis tugas baru (hanya setelah Bos memerintahkan):
 
 ## Daftar tugas saat ini
 
-(Kosong. Belum ada tugas. Menunggu perintah Bos.)
+## Tugas Video 1 — Kenapa Menguap Itu Menular?
+
+- Status: belum
+- Penanggung jawab: -
+- Baca dulu: `panduan/panduan-pembuatan-video.md`, `aset/README.md`,
+  `naskah/video-01-menguap-menular.md`
+- Langkah:
+  1. Buat video vertikal 9:16, durasi sekitar 45 detik, persis
+     mengikuti tabel adegan di naskah video 01.
+  2. Tokoh utama dari `aset/tokoh/lembar-tokoh-utama.svg`, latar
+     `aset/latar/latar-psikologi.svg`, ikon otak dari `aset/ikon/`.
+  3. Hanya narator yang bicara. Tokoh tidak bicara, tidak ada dialog
+     antar tokoh.
+  4. Teks layar persis seperti kolom teks di naskah, mengikuti narasi.
+  5. Periksa sendiri: wajah tokoh konsisten, teks terbaca, suara
+     jelas, durasi 30-60 detik.
+- Hasil yang dilaporkan: file video jadi beserta hasil pemeriksaan
+  sendiri apa adanya. Dilarang posting tanpa perintah Bos.
+- Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
+  Bos memeriksa dan memerintahkan posting.
