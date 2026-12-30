@@ -13,3 +13,6 @@ Status yang sah: `ide`, `diajukan`, `naskah`, `produksi`,
 | 2 | Baru masuk kamar langsung lupa (efek pintu) | psikologi | naskah | naskah/video-02-efek-pintu.md | - |
 | 3 | Sudah jatuh, baru dibilang awas | umum/humor | naskah | naskah/video-03-sudah-jatuh-baru-awas.md | - |
 | 4 | Tips ingat nama orang (trik 3 kali) | psikologi/tips | naskah | naskah/video-04-tips-ingat-nama.md | - |
+| 5 | Payung dibawa pas cerah, ditinggal pas hujan | umum/humor | naskah | naskah/video-05-payung-pas-cerah.md | - |
+| 6 | Sudah di kasir, dompet ketinggalan | umum/humor | naskah | naskah/video-06-dompet-di-kasir.md | - |
+| 7 | Dipanggil ibu, pura-pura tidak dengar | umum/humor | naskah | naskah/video-07-dipanggil-ibu.md | - |

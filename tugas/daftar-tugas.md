@@ -137,3 +137,72 @@ Format menulis tugas baru (hanya setelah Bos memerintahkan):
   sendiri apa adanya. Dilarang posting tanpa perintah Bos.
 - Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
   Bos memeriksa dan memerintahkan posting.
+
+## Tugas Video 5 — Payung Dibawa Pas Cerah, Ditinggal Pas Hujan
+
+- Status: belum
+- Penanggung jawab: -
+- Baca dulu: `panduan/panduan-pembuatan-video.md`, `referensi/README.md`,
+  `naskah/video-05-payung-pas-cerah.md`
+- Langkah:
+  1. Tonton referensi animasi, lalu buat video vertikal 9:16,
+     durasi sekitar 50 detik, persis mengikuti tabel adegan naskah,
+     termasuk nada narator tiap adegan. Buat lebih agresif dari
+     referensi, kamera diam dan stabil.
+  2. Tokoh digambar ulang sebagai animasi dari referensi lembar
+     tokoh. Dilarang menggerakkan foto.
+  3. Narator excited dan ekspresif. Hanya narator yang bicara.
+  4. Teks layar persis seperti kolom teks di naskah, muncul pop.
+  5. Periksa sendiri: wajah konsisten, ekspresi berubah tiap
+     adegan, kamera tidak mengikuti objek terus, teks terbaca,
+     suara tidak datar, durasi 30-60 detik.
+- Hasil yang dilaporkan: file video jadi beserta hasil pemeriksaan
+  sendiri apa adanya. Dilarang posting tanpa perintah Bos.
+- Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
+  Bos memeriksa dan memerintahkan posting.
+
+## Tugas Video 6 — Sudah di Kasir, Dompet Ketinggalan
+
+- Status: belum
+- Penanggung jawab: -
+- Baca dulu: `panduan/panduan-pembuatan-video.md`, `referensi/README.md`,
+  `naskah/video-06-dompet-di-kasir.md`
+- Langkah:
+  1. Tonton referensi animasi, lalu buat video vertikal 9:16,
+     durasi sekitar 50 detik, persis mengikuti tabel adegan naskah,
+     termasuk nada narator tiap adegan. Buat lebih agresif dari
+     referensi, kamera diam dan stabil.
+  2. Tokoh digambar ulang sebagai animasi dari referensi lembar
+     tokoh. Dilarang menggerakkan foto.
+  3. Narator excited dan ekspresif. Hanya narator yang bicara.
+  4. Teks layar persis seperti kolom teks di naskah, muncul pop.
+  5. Periksa sendiri: wajah konsisten, ekspresi berubah tiap
+     adegan, kamera tidak mengikuti objek terus, teks terbaca,
+     suara tidak datar, durasi 30-60 detik.
+- Hasil yang dilaporkan: file video jadi beserta hasil pemeriksaan
+  sendiri apa adanya. Dilarang posting tanpa perintah Bos.
+- Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
+  Bos memeriksa dan memerintahkan posting.
+
+## Tugas Video 7 — Dipanggil Ibu, Pura-Pura Tidak Dengar
+
+- Status: belum
+- Penanggung jawab: -
+- Baca dulu: `panduan/panduan-pembuatan-video.md`, `referensi/README.md`,
+  `naskah/video-07-dipanggil-ibu.md`
+- Langkah:
+  1. Tonton referensi animasi, lalu buat video vertikal 9:16,
+     durasi sekitar 50 detik, persis mengikuti tabel adegan naskah,
+     termasuk nada narator tiap adegan. Buat lebih agresif dari
+     referensi, kamera diam dan stabil.
+  2. Tokoh digambar ulang sebagai animasi dari referensi lembar
+     tokoh. Dilarang menggerakkan foto.
+  3. Narator excited dan ekspresif. Hanya narator yang bicara.
+  4. Teks layar persis seperti kolom teks di naskah, muncul pop.
+  5. Periksa sendiri: wajah konsisten, ekspresi berubah tiap
+     adegan, kamera tidak mengikuti objek terus, teks terbaca,
+     suara tidak datar, durasi 30-60 detik.
+- Hasil yang dilaporkan: file video jadi beserta hasil pemeriksaan
+  sendiri apa adanya. Dilarang posting tanpa perintah Bos.
+- Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
+  Bos memeriksa dan memerintahkan posting.
