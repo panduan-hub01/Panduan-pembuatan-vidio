@@ -286,3 +286,55 @@ tidak ada salah referensi.
   sendiri apa adanya. Dilarang posting tanpa perintah Bos.
 - Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
   Bos memeriksa dan memerintahkan posting.
+
+## Tugas Video 9 — Kenapa Antrean Sebelah Selalu Lebih Cepat?
+
+- Status: belum
+- Penanggung jawab: -
+- Baca dulu: ikuti ALUR KERJA PEMBUAT VIDEO di atas, naskahnya
+  `naskah/video-09-antrean-sebelah.md`
+- Langkah:
+  1. Buat video vertikal 9:16, durasi sekitar 50 detik, persis
+     mengikuti tabel adegan naskah, termasuk nada narator dan kata
+     HURUF KAPITAL yang ditekan. Buat lebih agresif dari referensi,
+     kamera diam dan stabil.
+  2. File gambar asli lembar tokoh WAJIB dimasukkan sebagai
+     referensi gambar ke alat generate tiap adegan. Dilarang
+     menggambar tokoh pakai kode dari deskripsi. Tokoh besar
+     mengisi frame 65-80%, kepala besar chibi, latar berdetail,
+     teks sangat besar (bible bagian 2A).
+  3. Narator excited energi 8/10 dengan arahan suara baku bible
+     bagian 7. Hanya narator yang bicara. Suara lemah wajib
+     generate ulang.
+  4. Periksa sendiri berdampingan dengan lembar tokoh dan frame
+     referensi sebelum lapor.
+- Hasil yang dilaporkan: file video jadi beserta hasil pemeriksaan
+  sendiri apa adanya. Dilarang posting tanpa perintah Bos.
+- Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
+  Bos memeriksa dan memerintahkan posting.
+
+## Tugas Video 10 — Buka Kulkas Cuma Bengong
+
+- Status: belum
+- Penanggung jawab: -
+- Baca dulu: ikuti ALUR KERJA PEMBUAT VIDEO di atas, naskahnya
+  `naskah/video-10-buka-kulkas-bengong.md`
+- Langkah:
+  1. Buat video vertikal 9:16, durasi sekitar 50 detik, persis
+     mengikuti tabel adegan naskah, termasuk nada narator dan kata
+     HURUF KAPITAL yang ditekan. Buat lebih agresif dari referensi,
+     kamera diam dan stabil.
+  2. File gambar asli lembar tokoh WAJIB dimasukkan sebagai
+     referensi gambar ke alat generate tiap adegan. Dilarang
+     menggambar tokoh pakai kode dari deskripsi. Tokoh besar
+     mengisi frame 65-80%, kepala besar chibi, latar berdetail,
+     teks sangat besar (bible bagian 2A).
+  3. Narator excited energi 8/10 dengan arahan suara baku bible
+     bagian 7. Hanya narator yang bicara. Suara lemah wajib
+     generate ulang.
+  4. Periksa sendiri berdampingan dengan lembar tokoh dan frame
+     referensi sebelum lapor.
+- Hasil yang dilaporkan: file video jadi beserta hasil pemeriksaan
+  sendiri apa adanya. Dilarang posting tanpa perintah Bos.
+- Gerbang persetujuan: WAJIB. Berhenti setelah video jadi, tunggu
+  Bos memeriksa dan memerintahkan posting.

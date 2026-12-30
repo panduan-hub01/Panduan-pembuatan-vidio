@@ -17,3 +17,5 @@ Status yang sah: `ide`, `diajukan`, `naskah`, `produksi`,
 | 6 | Sudah di kasir, dompet ketinggalan | umum/humor | naskah | naskah/video-06-dompet-di-kasir.md | - |
 | 7 | Dipanggil ibu, pura-pura tidak dengar | umum/humor | naskah | naskah/video-07-dipanggil-ibu.md | - |
 | 8 | Bilang tidak pedas, padahal keringatan | umum/humor | naskah | naskah/video-08-tidak-pedas.md | - |
+| 9 | Kenapa Antrean Sebelah Selalu Lebih Cepat? | umum/humor | naskah | naskah/video-09-antrean-sebelah.md | - |
+| 10 | Buka Kulkas Cuma Bengong | umum/humor | naskah | naskah/video-10-buka-kulkas-bengong.md | - |
