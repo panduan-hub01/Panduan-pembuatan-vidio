@@ -124,6 +124,16 @@ warna sweater berubah, atau tokoh menjadi hewan.
 
 ## 6A. Tokoh digambar ulang sebagai animasi (WAJIB)
 
+- SEBELUM membuat video, WAJIB tonton referensi animasi di
+  `referensi/animasi-referensi.html` dan baca `referensi/README.md`.
+  Ikuti pola gerak, ekspresi, teks besar, dan ritme adegannya.
+- Latar dan baju tokoh boleh diganti sesuai video. Polanya yang
+  wajib sama.
+- Referensi itu masih terlalu soft. Hasilmu WAJIB lebih agresif dan
+  hidup: gerakan lebih tegas, ekspresi lebih besar, transisi dan
+  pop teks lebih berani, kamera lebih sering zoom/geser, narator
+  lebih excited. Agresif artinya energik, bukan kasar/berisik.
+
 - Lembar tokoh di `aset/tokoh/` adalah REFERENSI identitas: wajah,
   rambut, kacamata, pakaian, warna, dan proporsi tokoh utama.
 - DILARANG mengambil foto/gambar lembar tokoh itu lalu
