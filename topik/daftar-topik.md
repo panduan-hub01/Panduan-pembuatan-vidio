@@ -11,3 +11,4 @@ Status yang sah: `ide`, `diajukan`, `naskah`, `produksi`,
 | | | | ide | | | |
 | 1 | Kenapa menguap itu menular | psikologi | naskah | naskah/video-01-menguap-menular.md | - |
 | 2 | Baru masuk kamar langsung lupa (efek pintu) | psikologi | naskah | naskah/video-02-efek-pintu.md | - |
+| 3 | Sudah jatuh, baru dibilang awas | umum/humor | naskah | naskah/video-03-sudah-jatuh-baru-awas.md | - |
