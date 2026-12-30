@@ -1,0 +1,171 @@
+# Panduan Pembuatan Video Fakta Animasi
+
+Dokumen ini adalah bible produksi. Pembacanya adalah mesin/AI anak buah.
+Semua kalimat di sini operasional: ada definisi, angka, urutan, syarat
+lolos, dan syarat tolak. Kalau ada yang ambigu, BERHENTI dan TANYA ke Bos.
+Dilarang menebak. Dilarang mengarang fakta. Dilarang asal jadi.
+
+## 0. Tingkat aturan
+
+- **WAJIB**: tidak boleh dilanggar tanpa izin Bos.
+- **BOLEH IMPROVISASI**: bebas diatur pengerja selama aturan WAJIB aman.
+- **WAJIB TANYA DULU**: tidak boleh diputuskan sendiri. Contoh: mengganti
+  tokoh, mengganti suara narator, topik sensitif, klaim kesehatan kuat,
+  memposting ke akun, mengubah panduan ini.
+- Panduan ini patokan dasar, bukan aturan paten. Perintah langsung Bos
+  di chat selalu menang atas panduan ini.
+- Perubahan konsep hanya berlaku setelah Bos menyetujui DAN panduan ini
+  diperbarui di repo.
+
+## 1. Konsep kanal (WAJIB)
+
+- Satu konten yang sama diposting ke YouTube Shorts, Facebook Reels,
+  dan Instagram Reels.
+- Kategori: fakta sains, fakta psikologi, fakta kesehatan, fakta umum.
+- Format: video vertikal 9:16, durasi 30-60 detik, target sekitar
+  45 detik. Satu video = satu fakta. Dilarang mencampur dua fakta.
+- Yang bicara hanya SATU narator/pengisi suara tetap. Suara ini ciri
+  khas kanal, tidak boleh berganti tanpa izin Bos.
+- DILARANG presenter ala berita yang bicara ke kamera.
+- DILARANG dialog antar tokoh. Tokoh tidak saling bicara.
+- Visual adalah adegan animasi sederhana yang bergerak mengikuti
+  kalimat narasi yang sedang dibicarakan.
+- Teks besar di layar WAJIB ada, mengikuti narasi, karena banyak
+  penonton menonton tanpa suara.
+
+## 2. Tokoh utama (WAJIB)
+
+Definisi "tokoh utama" selalu orang yang sama persis:
+
+- Laki-laki muda Indonesia, kulit sawo matang.
+- Rambut hitam pendek rapi.
+- Kacamata bulat hitam.
+- Sweater biru toska, celana krem, sepatu oranye.
+- Proporsi kartun sederhana, kepala agak besar, mata besar ekspresif.
+- Patokan visual: `aset/tokoh/lembar-tokoh-utama.webp`.
+- Ekspresi baku: senyum melambai, kaget, berpikir, menunjuk penonton,
+  memegang kaca pembesar, jempol. Ekspresi lain boleh selama wajah,
+  rambut, kacamata, dan pakaian tidak berubah.
+- Peran tokoh utama adalah aktor di dalam adegan, BUKAN presenter.
+  Contoh: narator bilang "kurang tidur membuat otak sulit fokus",
+  adegannya tokoh utama menguap di meja kerja dan huruf di depannya
+  menjadi kabur.
+- Tokoh pendukung BOLEH muncul sekali pakai sesuai topik (dokter,
+  ilmuwan, guru, orang tua) dengan gaya gambar yang sama. Mereka hanya
+  berakting, tidak bicara.
+- Aksesoris per kategori BOLEH ditambah: jas lab/kaca pembesar untuk
+  sains, ikon otak untuk psikologi, stetoskop/ikon hati untuk
+  kesehatan. Pakaian dasar tokoh utama tidak berubah.
+
+Syarat tolak: wajah tokoh berubah jadi orang lain, kacamata hilang,
+warna sweater berubah, atau tokoh menjadi hewan.
+
+## 3. Gaya visual (WAJIB)
+
+- Animasi 2D sederhana, flat vector, garis tepi tebal bersih, warna
+  datar, shading minimal.
+- Warna khas kanal: biru toska, krem, oranye sebagai aksen.
+- Warna latar per kategori: sains biru muda, psikologi ungu muda,
+  kesehatan hijau muda, fakta umum kuning muda.
+- Latar sederhana, satu ruangan/suasana per adegan, tidak ramai.
+- Gerakan ringan saja: tokoh bergeser, membesar-mengecil, berkedip,
+  benda muncul dengan efek pop, panah/lingkaran penanda, transisi geser.
+- Dilarang memakai gambar, musik, atau klip orang lain tanpa lisensi
+  yang jelas dan tercatat di `aset/README.md`.
+
+## 4. Teks di layar (WAJIB)
+
+- Maksimal 7 kata per tampilan teks.
+- Huruf tebal, besar, kontras tinggi terhadap latar.
+- Teks muncul mengikuti narasi, kata kunci boleh diberi warna oranye.
+- Teks tidak boleh menutupi wajah tokoh utama.
+- Jaga area aman: jangan taruh teks di tepi bawah tempat caption dan
+  tombol platform, dan jangan di tepi kanan tempat tombol aksi.
+
+## 5. Struktur video (WAJIB)
+
+1. Detik 0-3: HOOK. Lihat `panduan/skill-riset-hook.md`. Tanpa sapaan,
+   tanpa logo, tanpa kalimat "di video ini kita akan membahas".
+2. Detik 3-40: isi fakta, dibagi 3-5 adegan pendek. Setiap adegan
+   punya satu kalimat narasi, satu teks layar, satu gambar adegan.
+3. Detik terakhir (sekitar 5 detik): kesimpulan satu kalimat plus
+   ajakan follow. Jawaban inti fakta boleh ditahan sampai bagian ini
+   supaya penonton menonton sampai selesai.
+
+## 6. Naskah dan fakta (WAJIB)
+
+- Bahasa Indonesia santai, kalimat pendek, seperti bercerita ke teman.
+  Bukan bahasa buku, bukan bahasa berita.
+- Hook harus jujur: yang dijanjikan hook wajib benar-benar dibahas.
+  Dilarang clickbait bohong.
+- Setiap fakta WAJIB dicek sebelum naskah diajukan. Definisi "fakta
+  tercek": minimal satu sumber tepercaya (jurnal, lembaga resmi,
+  universitas, media sains bereputasi) dicatat tautannya di file topik.
+  Ingatan model saja BUKAN sumber.
+- Angka, persentase, dan klaim besar wajib ada sumbernya. Kalau tidak
+  ada sumber, angka itu dihapus atau topik dibuang.
+- Kesehatan: dilarang diagnosis, dilarang janji menyembuhkan, dilarang
+  menyarankan menghentikan obat. Hanya fakta umum, dan bila perlu
+  tambahkan anjuran konsultasi ke tenaga medis.
+- Psikologi: dilarang klaim "psikologi gelap" yang tidak terbukti,
+  misalnya membaca pikiran orang dari tatapan. Hanya fakta yang
+  didukung riset.
+- Isi naskah tiap video DIDISKUSIKAN dan disetujui Bos dulu sebelum
+  produksi. Panduan ini mengatur bentuk dan aturannya, bukan isi
+  naskahnya.
+
+## 7. Suara dan musik (WAJIB)
+
+- Satu narator tetap, nada ramah, jelas, agak bersemangat, kecepatan
+  bicara sedang. Sekitar 130-150 kata per menit.
+- Musik latar instrumental ringan, volume jauh di bawah suara narator.
+- Efek suara kecil boleh: pop, ding, whoosh transisi. Tidak ramai.
+
+## 8. Alur kerja (WAJIB, tidak boleh loncat)
+
+1. Baca panduan ini dan `topik/daftar-topik.md`.
+2. Lakukan riset hook sesuai `panduan/skill-riset-hook.md`.
+3. Ajukan ke Bos: topik, kategori, 5 varian hook beserta skornya,
+   ringkasan isi, dan sumber fakta. TUNGGU persetujuan Bos.
+4. Tulis naskah lengkap memakai `panduan/template-naskah.md`:
+   per adegan ada detik, kalimat narasi, teks layar, gambar adegan.
+   TUNGGU persetujuan Bos.
+5. Produksi video hanya dari naskah yang disetujui. Dilarang menambah
+   klaim baru di luar naskah.
+6. Periksa sendiri dengan daftar cek di bagian 9. Laporkan hasil
+   pemeriksaan apa adanya, termasuk yang gagal.
+7. TUNGGU persetujuan Bos sebelum posting. Posting hanya setelah Bos
+   bilang jalan.
+8. Setelah posting ke YouTube, Facebook, Instagram: ubah status topik
+   menjadi selesai dan catat ketiga tautannya di `topik/daftar-topik.md`.
+
+Status topik yang sah hanya: `ide`, `diajukan`, `naskah`, `produksi`,
+`menunggu-posting`, `selesai`, `dibuang`. Pengerja yang mengambil topik
+WAJIB mengubah statusnya lebih dulu supaya pengerja lain tidak
+mengerjakan fakta yang sama.
+
+## 9. Daftar cek sebelum lapor (WAJIB)
+
+- [ ] Tokoh utama sama persis dengan lembar tokoh.
+- [ ] Tidak ada dialog antar tokoh, tidak ada presenter ala berita.
+- [ ] Hook muncul di 3 detik pertama: narasi, teks, visual sejalan.
+- [ ] Durasi 30-60 detik, rasio 9:16.
+- [ ] Teks terbaca, maksimal 7 kata per tampilan, tidak menutupi wajah.
+- [ ] Suara narator jelas, musik tidak menutupi suara.
+- [ ] Semua klaim sesuai naskah yang disetujui dan punya sumber.
+- [ ] Tidak ada aset tanpa lisensi jelas.
+
+Kalau satu saja gagal: perbaiki, atau laporkan gagal apa adanya.
+Dilarang melaporkan "selesai" untuk pekerjaan yang belum terverifikasi.
+Definisi "selesai": sudah posting dan tautannya tercatat di repo.
+File video jadi saja BUKAN selesai.
+
+## 10. Posting (WAJIB TANYA DULU)
+
+- Judul pendek, memancing penasaran, tapi jujur.
+- Caption 1-2 kalimat plus satu pertanyaan ke penonton.
+- Hashtag secukupnya: campuran umum dan kategori, contoh
+  #fakta #faktapsikologi #tahukahkamu.
+- Jadwal konsisten, target satu video per hari di jam ramai malam,
+  kecuali Bos memerintahkan lain.
+- Dilarang posting ulang video yang sama persis dalam waktu dekat.
