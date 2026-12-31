@@ -81,19 +81,23 @@ tidak ada salah referensi.
    kekurangan dan bukan alasan berhenti: pakai patokan warna
    kategori di atas. Ikon dari `aset/ikon/` bila naskah menyebutnya
    atau adegan membutuhkannya. Jangan memakai aset dari luar repo.
-7. Buat videonya: vertikal 9:16, durasi sesuai naskah (30-60 detik),
+7. UJI DULU SATU ADEGAN: buat satu adegan pertama memakai model
+   asli dari lembar tokoh, lihat sendiri hasilnya sudah sama dengan
+   model dan pola video contoh atau belum. Belum sama, perbaiki di
+   situ. Sudah sama, lanjut buat videonya sampai jadi.
+8. Buat videonya: vertikal 9:16, durasi sesuai naskah (30-60 detik),
    adegan 3-5 detik, ekspresi berubah tiap adegan, kamera diam dan
    stabil, teks pop mengikuti kata kunci, hanya narator yang bicara
    dan wajib excited.
-8. Periksa sendiri sebelum lapor: wajah tokoh konsisten dengan
+9. Periksa sendiri sebelum lapor: wajah tokoh konsisten dengan
    referensi foto, pola animasi sesuai referensi video, kamera tidak
    mengikuti objek terus, teks terbaca, suara tidak datar, durasi
    benar. Kalau ada yang meleset, perbaiki dulu, jangan dilapor
    sebagai selesai.
-9. Laporkan hasil apa adanya ke Bos: file video jadi beserta hasil
+10. Laporkan hasil apa adanya ke Bos: file video jadi beserta hasil
    pemeriksaan sendiri. BERHENTI di sini. Dilarang posting sebelum
    Bos memeriksa dan memerintahkan posting.
-10. Kalau ada langkah yang tidak bisa dilakukan atau file tidak
+11. Kalau ada langkah yang tidak bisa dilakukan atau file tidak
     ditemukan, BERHENTI dan laporkan persis yang gagal. Jangan
     mengganti referensi, naskah, atau aturan dengan karangan sendiri.
 

@@ -14,8 +14,55 @@ Dilarang menebak. Dilarang mengarang fakta. Dilarang asal jadi.
   memposting ke akun, mengubah panduan ini.
 - Panduan ini patokan dasar, bukan aturan paten. Perintah langsung Bos
   di chat selalu menang atas panduan ini.
+- Angka di panduan ini adalah PATOKAN AWAL sesuai kebutuhan adegan,
+  bukan harga mati yang harus persis di semua video. Yang WAJIB
+  adalah prinsip dan hasil akhirnya: tokoh sama dengan modelnya dan
+  dominan terbaca, latar berdetail, teks sangat besar terbaca,
+  narator excited tidak lemah, kamera tenang, cerita jelas. Ukuran
+  tokoh, jumlah dan panjang adegan, ukuran teks, dan tempo menyesuaikan
+  kebutuhan adegan serta naskah yang disetujui Bos. Tabel adegan di
+  naskah yang disetujui Bos menang atas patokan umum panduan ini.
+  Jangan berhenti hanya karena angka di naskah beda dari patokan
+  umum; berhenti hanya kalau ada yang benar-benar bertentangan
+  dengan prinsip wajib di atas atau file yang dibutuhkan tidak ada.
 - Perubahan konsep hanya berlaku setelah Bos menyetujui DAN panduan ini
   diperbarui di repo.
+
+## 0B. Batas improvisasi (WAJIB, baca ini dulu)
+
+TIDAK BOLEH DIUBAH anak buah:
+
+1. Model tokoh: sama persis dengan lembar tokoh (wajah, rambut
+   bervolume menyapu kanan, kacamata bulat hitam besar, kepala besar
+   chibi, mata besar, badan berisi, kaki tidak kurus, sepatu oranye
+   utuh). File gambar aslinya wajib jadi referensi gambar tiap
+   adegan. Dilarang tokoh karangan, dilarang gambar pakai kode.
+2. Konsep: narator yang bicara, tokoh hanya berakting tidak bicara,
+   bukan presenter, bukan dialog antar tokoh.
+3. Naskah yang sudah disetujui Bos: narasi, urutan adegan, teks
+   layar diikuti apa adanya. Tidak diubah, dipanjangkan, digabung,
+   atau dipecah sendiri.
+4. Kualitas wajib: tokoh dominan terbaca tidak tenggelam, latar
+   ruangan berdetail bukan polos, teks sangat besar terbaca,
+   narator excited tidak lemah, kamera tenang tidak mengejar objek.
+5. Kejujuran fakta: klaim bersumber, tidak mengarang fakta/angka.
+6. Posting: dilarang sebelum Bos memeriksa dan memerintahkan.
+
+BOLEH DIATUR anak buah sesuai kebutuhan adegan:
+
+1. Ukuran tokoh di frame: tunggal besar, close-up lebih besar, dua
+   tokoh/ruang ramai lebih kecil asal tetap dominan.
+2. Latar dan benda pendukung, warna dasar mengikuti kategori.
+3. Baju tokoh, identitas wajah/rambut/kacamata tetap.
+4. Pose, ekspresi, gerakan, mengikuti arahan adegan naskah.
+5. Elemen pendukung: ikon, panah, balon pikiran, efek pop.
+6. Musik dan efek suara ringan, volume di bawah narator.
+
+Penentu: yang tidak boleh, jangan dilakukan. Yang boleh, atur
+sendiri sesuai adegan. Di luar dua daftar ini, berhenti dan tanya
+hanya bila menyangkut model tokoh, naskah, atau posting. Selain itu
+jalan terus, jangan berhenti cuma soal angka atau file pendukung
+yang tidak disebut naskah.
 
 ## 0A. Pembagian peran (WAJIB)
 
@@ -68,19 +115,23 @@ tidak ada salah referensi.
    kekurangan dan bukan alasan berhenti: pakai patokan warna
    kategori di atas. Ikon dari `aset/ikon/` bila naskah menyebutnya
    atau adegan membutuhkannya. Jangan memakai aset dari luar repo.
-7. Buat videonya: vertikal 9:16, durasi sesuai naskah (30-60 detik),
+7. UJI DULU SATU ADEGAN: buat satu adegan pertama memakai model
+   asli dari lembar tokoh, lihat sendiri hasilnya sudah sama dengan
+   model dan pola video contoh atau belum. Belum sama, perbaiki di
+   situ. Sudah sama, lanjut buat videonya sampai jadi.
+8. Buat videonya: vertikal 9:16, durasi sesuai naskah (30-60 detik),
    adegan pendek 3-7 detik, ekspresi berubah tiap adegan, kamera diam dan
    stabil, teks pop mengikuti kata kunci, hanya narator yang bicara
    dan wajib excited.
-8. Periksa sendiri sebelum lapor: wajah tokoh konsisten dengan
+9. Periksa sendiri sebelum lapor: wajah tokoh konsisten dengan
    referensi foto, pola animasi sesuai referensi video, kamera tidak
    mengikuti objek terus, teks terbaca, suara tidak datar, durasi
    benar. Kalau ada yang meleset, perbaiki dulu, jangan dilapor
    sebagai selesai.
-9. Laporkan hasil apa adanya ke Bos: file video jadi beserta hasil
+10. Laporkan hasil apa adanya ke Bos: file video jadi beserta hasil
    pemeriksaan sendiri. BERHENTI di sini. Dilarang posting sebelum
    Bos memeriksa dan memerintahkan posting.
-10. Kalau ada langkah yang tidak bisa dilakukan atau file tidak
+11. Kalau ada langkah yang tidak bisa dilakukan atau file tidak
     ditemukan, BERHENTI dan laporkan persis yang gagal. Jangan
     mengganti referensi, naskah, atau aturan dengan karangan sendiri.
 
@@ -237,7 +288,7 @@ berdampingan dengan lembar tokoh dan frame video referensi:
 1. Detik 0-3: HOOK. Lihat `panduan/skill-riset-hook.md`. Tanpa sapaan,
    tanpa logo, tanpa kalimat "di video ini kita akan membahas".
 2. Setelah hook sampai sekitar 5 detik sebelum akhir: isi cerita/
-   fakta, dibagi menjadi 8-10 adegan pendek (untuk video 45-55
+   fakta, dibagi menjadi adegan-adegan pendek, umumnya 8-10 adegan (untuk video 45-55
    detik). Setiap adegan punya narasi, satu teks layar, satu gambar
    adegan, dan ekspresi tokoh yang berubah.
 3. Sekitar 5-7 detik terakhir: kesimpulan satu kalimat plus
@@ -428,7 +479,8 @@ mengerjakan fakta yang sama.
 - [ ] Tidak ada dialog antar tokoh, tidak ada presenter ala berita.
 - [ ] Hook muncul di 3 detik pertama: narasi, teks, visual sejalan.
 - [ ] Durasi 30-60 detik, rasio 9:16.
-- [ ] Teks terbaca, maksimal 7 kata per tampilan, tidak menutupi wajah.
+- [ ] Teks sangat besar dan terbaca sekilas, umumnya maksimal 7 kata
+      per tampilan, tidak menutupi wajah.
 - [ ] Suara narator jelas, musik tidak menutupi suara.
 - [ ] Semua klaim sesuai naskah yang disetujui dan punya sumber.
 - [ ] Tidak ada aset tanpa lisensi jelas.
