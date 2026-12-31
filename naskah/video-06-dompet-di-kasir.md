@@ -19,6 +19,29 @@
 | 37-44 | hangat | Triknya, cek tiga benda sebelum keluar: HP, dompet, kunci. | CEK HP, DOMPET, KUNCI | Tiga ikon muncul berurutan dicentang |
 | 44-50 | semangat | Kamu pernah ngalamin? Cerita di komentar. Follow untuk berikutnya. | PERNAH NGALAMIN? | Tokoh jempol ke kamera |
 
+
+## Salinan baca untuk pembaca suara
+
+Hanya teks di bawah ini yang dimasukkan ke pembaca suara, persis apa adanya. Keterangan nada, teks layar, dan gambar adegan tidak ikut dimasukkan.
+
+Sudah di kasir, dompetnya ketinggalan.
+
+Antreannya panjang, barangnya sudah discan semua.
+
+Saku kiri kosong, saku kanan kosong. Keringat dingin mulai keluar.
+
+Orang di belakang mulai batuk-batuk kecil.
+
+Padahal dompetnya di rumah, di atas meja. Santai banget.
+
+Untung sekarang bisa bayar pakai hape. Satu ketuk, beres.
+
+Dia jalan keluar sok santai, padahal jantungnya masih balapan.
+
+Triknya, cek tiga benda sebelum keluar: hape, dompet, kunci.
+
+Kamu pernah ngalamin? Cerita di komentar. follow untuk berikutnya.
+
 ## Posting
 
 - Judul: Sudah di Kasir, Dompet Ketinggalan

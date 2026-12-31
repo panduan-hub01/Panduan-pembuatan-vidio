@@ -31,6 +31,27 @@
 | 43-50 | Uniknya, anak di bawah empat tahun biasanya belum ketularan, karena empatinya masih berkembang. | ANAK KECIL BELUM KETULARAN | Anak kecil menatap orang menguap dengan polos, tidak ikut menguap |
 | 50-55 | Jadi kalau kamu ikut menguap, otakmu sedang terhubung dengan orang lain. Follow untuk fakta berikutnya. | OTAKMU SEDANG TERHUBUNG | Tokoh utama tersenyum, jempol ke kamera, teks follow |
 
+
+## Salinan baca untuk pembaca suara
+
+Hanya teks di bawah ini yang dimasukkan ke pembaca suara, persis apa adanya. Keterangan nada, teks layar, dan gambar adegan tidak ikut dimasukkan.
+
+Kamu barusan ikut menguap, kan?
+
+Padahal kamu tidak ngantuk. Bahkan membaca kata menguap saja bisa bikin kamu ikut menguap.
+
+Banyak yang kira ini karena otak kekurangan oksigen. Ternyata itu mitos, sudah diuji dan tidak terbukti.
+
+Di otak kita ada sistem neuron cermin. Ia aktif saat kita bergerak, dan juga saat melihat orang lain bergerak.
+
+Saat melihat orang menguap, otak diduga ikut meniru. Penelitian menunjukkan ini berkaitan dengan empati.
+
+Makanya menguap lebih gampang menular dari keluarga dan teman dekat, daripada dari orang asing.
+
+Uniknya, anak di bawah empat tahun biasanya belum ketularan, karena empatinya masih berkembang.
+
+Jadi kalau kamu ikut menguap, otakmu sedang terhubung dengan orang lain. follow untuk fakta berikutnya.
+
 ## Posting
 
 - Judul: Kenapa Menguap Itu Menular? Otakmu Ikut Meniru

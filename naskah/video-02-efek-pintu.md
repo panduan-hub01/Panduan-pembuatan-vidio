@@ -30,6 +30,25 @@
 | 38-46 | Balik ke ruangan awal pun tidak selalu membantu. Yang berpengaruh adalah batasnya, bukan ruangannya. | BALIK PUN BELUM TENTU INGAT | Tokoh balik lewat pintu, tetap menggaruk kepala bingung |
 | 46-55 | Triknya, ucapkan tujuanmu keras-keras sebelum berangkat. Follow untuk fakta berikutnya. | UCAPKAN TUJUANMU KERAS-KERAS | Tokoh berjalan sambil menunjuk, balon pikiran gunting tetap utuh sampai tujuan |
 
+
+## Salinan baca untuk pembaca suara
+
+Hanya teks di bawah ini yang dimasukkan ke pembaca suara, persis apa adanya. Keterangan nada, teks layar, dan gambar adegan tidak ikut dimasukkan.
+
+Baru masuk kamar, langsung lupa mau ngapain?
+
+Padahal tadi jelas banget mau ambil sesuatu. Begitu lewat pintu, hilang.
+
+Fenomena ini namanya efek pintu. Otak diduga membagi ingatan jadi bab-bab, dan pintu adalah batas babnya.
+
+Begitu masuk ruangan baru, otak menutup bab lama dan membuka bab baru. Pikiran dari ruangan sebelumnya jadi susah dijangkau.
+
+Peneliti pernah mengujinya. Orang lebih sering lupa setelah melewati pintu, dibanding berjalan sejauh yang sama di ruangan yang sama.
+
+Balik ke ruangan awal pun tidak selalu membantu. Yang berpengaruh adalah batasnya, bukan ruangannya.
+
+Triknya, ucapkan tujuanmu keras-keras sebelum berangkat. follow untuk fakta berikutnya.
+
 ## Posting
 
 - Judul: Baru Masuk Kamar Langsung Lupa? Ini Efek Pintu

@@ -19,6 +19,29 @@
 | 38-45 | hangat | Tapi besoknya dipanggil lagi, pura-pura tidak dengar lagi. Memang begitu siklusnya. | SIKLUSNYA BEGITU TERUS | Adegan awal berulang cepat, lingkaran panah |
 | 45-50 | semangat | Di rumahmu siapa yang begini? Tag orangnya. Follow ya. | TAG ORANGNYA | Tokoh jempol ke kamera |
 
+
+## Salinan baca untuk pembaca suara
+
+Hanya teks di bawah ini yang dimasukkan ke pembaca suara, persis apa adanya. Keterangan nada, teks layar, dan gambar adegan tidak ikut dimasukkan.
+
+Dipanggil ibu, pura-pura tidak dengar.
+
+Panggilan pertama, masih aman. Panggilan kedua, mulai waswas.
+
+Kenapa kita begitu? Karena kita tahu, sekali jawab, tugas langsung datang.
+
+Panggilan ketiga pakai nama lengkap. Itu tanda bahaya.
+
+Langsung lari. Iya, Bu, datang!
+
+Sampai dapur, ternyata cuma disuruh ambilkan garam.
+
+Dia ambil garamnya sambil senyum. Dalam hati, untung bukan cuci piring.
+
+Tapi besoknya dipanggil lagi, pura-pura tidak dengar lagi. Memang begitu siklusnya.
+
+Di rumahmu siapa yang begini? tag orangnya. follow ya.
+
 ## Posting
 
 - Judul: Dipanggil Ibu, Pura-Pura Tidak Dengar

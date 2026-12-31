@@ -19,6 +19,29 @@
 | 35-43 | geli | Besoknya hujan, payungnya ikut. Dia senyum-senyum sendiri. | AKHIRNYA IKUT | Tokoh jalan di hujan dengan payung, bangga, kamera diam |
 | 43-50 | semangat | Kamu tim bawa payung pas cerah juga? Cerita di komentar. Follow ya. | KAMU TIM YANG MANA? | Tokoh jempol ke kamera |
 
+
+## Salinan baca untuk pembaca suara
+
+Hanya teks di bawah ini yang dimasukkan ke pembaca suara, persis apa adanya. Keterangan nada, teks layar, dan gambar adegan tidak ikut dimasukkan.
+
+Payung dibawa pas cerah, ditinggal pas hujan.
+
+Pagi-pagi langit biru, payungnya ikut jalan-jalan.
+
+Besoknya mendung gelap. Payungnya di mana?
+
+Di rumah. Santai di pojokan.
+
+Hujan turun, dia lari-lari cari teduhan.
+
+Anehnya ini kejadian berulang. Otak kita ingat payung pas lihat payung, bukan pas butuh.
+
+Triknya, taruh payung nempel di pintu keluar. Jadi kelihatan sebelum berangkat.
+
+Besoknya hujan, payungnya ikut. Dia senyum-senyum sendiri.
+
+Kamu tim bawa payung pas cerah juga? Cerita di komentar. follow ya.
+
 ## Posting
 
 - Judul: Payung Dibawa Pas Cerah, Ditinggal Pas Hujan

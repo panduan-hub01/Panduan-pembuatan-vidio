@@ -278,8 +278,7 @@ tidak ada salah referensi.
   `naskah/video-08-tidak-pedas.md`
 - Langkah:
   1. Buat video vertikal 9:16, durasi sekitar 50 detik, persis
-     mengikuti tabel adegan naskah, termasuk nada narator dan kata
-     HURUF KAPITAL yang ditekan. Buat lebih agresif dari referensi,
+     mengikuti tabel adegan naskah, termasuk nada narator dan salinan baca bersih di naskah. Buat lebih agresif dari referensi,
      kamera diam dan stabil.
   2. Tokoh dominan sesuai kebutuhan adegan (bible bagian 2A), kepala besar
      chibi, rambut bervolume menyapu kanan, mata besar, latar warung
@@ -306,8 +305,7 @@ tidak ada salah referensi.
   `naskah/video-09-antrean-sebelah.md`
 - Langkah:
   1. Buat video vertikal 9:16, durasi sekitar 50 detik, persis
-     mengikuti tabel adegan naskah, termasuk nada narator dan kata
-     HURUF KAPITAL yang ditekan. Buat lebih agresif dari referensi,
+     mengikuti tabel adegan naskah, termasuk nada narator dan salinan baca bersih di naskah. Buat lebih agresif dari referensi,
      kamera diam dan stabil.
   2. File gambar asli lembar tokoh WAJIB dimasukkan sebagai
      referensi gambar ke alat generate tiap adegan. Dilarang
@@ -332,8 +330,7 @@ tidak ada salah referensi.
   `naskah/video-10-buka-kulkas-bengong.md`
 - Langkah:
   1. Buat video vertikal 9:16, durasi sekitar 50 detik, persis
-     mengikuti tabel adegan naskah, termasuk nada narator dan kata
-     HURUF KAPITAL yang ditekan. Buat lebih agresif dari referensi,
+     mengikuti tabel adegan naskah, termasuk nada narator dan salinan baca bersih di naskah. Buat lebih agresif dari referensi,
      kamera diam dan stabil.
   2. File gambar asli lembar tokoh WAJIB dimasukkan sebagai
      referensi gambar ke alat generate tiap adegan. Dilarang

@@ -14,7 +14,7 @@ video. Naskah diajukan ke Bos dan hanya diproduksi setelah disetujui.
 
 ## Adegan
 
-| Detik | Nada narator | Narasi persis (kata ditekan = HURUF KAPITAL) | Teks di layar (maks 7 kata) | Pose, ekspresi, kamera, elemen |
+| Detik | Nada narator | Narasi persis (huruf biasa, tanpa kapital semua) | Teks di layar (maks 7 kata) | Pose, ekspresi, kamera, elemen |
 |---|---|---|---|---|
 | 0-3 | semangat | <hook> | <teks hook> | <visual detik pertama> |
 | 3-12 | penasaran | <kalimat isi 1> | <teks> | <adegan> |
@@ -39,9 +39,14 @@ video. Naskah diajukan ke Bos dan hanya diproduksi setelah disetujui.
 - Views 24 jam: <jumlah per platform>
 ```
 
-Narasi ditulis kalimat pendek (maksimal sekitar 12 kata), kata yang
-ditekan dengan HURUF KAPITAL, tanda seru/titik tiga untuk ledakan dan
-jeda sebelum kejutan. Suara digenerate dengan arahan suara baku di
-bible bagian 7: excited energi 8/10, tempo 155-175 kata per menit,
-tidak lemah, tidak datar, tidak seperti membaca berita. Suara lemah
-wajib generate ulang sebelum dilaporkan.
+Narasi ditulis kalimat pendek tegas seperti orang bercerita, huruf
+biasa tanpa kapital semua (kapital dieja mesin pembaca suara),
+penegasan memakai tanda seru dan jeda titik tiga singkat sebelum
+kejutan. Setiap naskah wajib punya bagian "Salinan baca untuk
+pembaca suara" berisi hanya kalimat yang dibacakan, angka dan
+singkatan ditulis sesuai bunyinya. Hanya salinan baca itu yang
+dimasukkan ke pembaca suara. Suara baku: laki-laki Indonesia
+energik tegas (Brave Cloud, avocado_v2:vg_id_m22), kecepatan
+sekitar 105, uji satu adegan dan dengarkan sendiri sebelum membuat
+penuh. Suara lemah, datar, atau ada kata dieja wajib diperbaiki dan
+diuji lagi sebelum dilaporkan.

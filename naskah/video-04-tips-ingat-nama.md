@@ -24,6 +24,31 @@
 | 36-43 | geli | Besoknya ketemu lagi, kamu langsung ingat. Dia yang kaget. | BESOKNYA LANGSUNG INGAT | Matahari terbit cepat, tokoh utama melambai percaya diri, pendukung terkejut senang |
 | 43-50 | semangat | Tiga kali ulangi, nama nempel sendiri. Follow untuk tips berikutnya. | TIGA KALI, NEMPEL SENDIRI | Tokoh utama jempol ke kamera, angka 1-2-3 muncul berurutan |
 
+
+## Salinan baca untuk pembaca suara
+
+Hanya teks di bawah ini yang dimasukkan ke pembaca suara, persis apa adanya. Keterangan nada, teks layar, dan gambar adegan tidak ikut dimasukkan.
+
+Baru kenalan, namanya langsung lupa?
+
+Padahal baru lima detik yang lalu dia sebut namanya.
+
+Kenapa bisa begitu? Karena otakmu sibuk mikir mau ngomong apa.
+
+Tenang, ada triknya. Ulangi namanya tiga kali.
+
+Pertama, langsung balas pakai namanya. Halo, Rina!
+
+Kedua, selipkan namanya di tengah obrolan. Kamu tinggal di mana, Rina?
+
+Ketiga, tutup dengan namanya. Senang kenalan sama kamu, Rina.
+
+Bonusnya, bayangkan namanya nempel di wajahnya. Rina, rambutnya dikuncir.
+
+Besoknya ketemu lagi, kamu langsung ingat. Dia yang kaget.
+
+Tiga kali ulangi, nama nempel sendiri. follow untuk tips berikutnya.
+
 ## Posting
 
 - Judul: Baru Kenalan Langsung Lupa Nama? Pakai Trik 3 Kali

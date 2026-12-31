@@ -434,10 +434,24 @@ Arahan suara baku, WAJIB dipakai persis saat generate suara
 Penulisan naskah untuk mendukung suara excited:
 
 - Kalimat narasi pendek, maksimal sekitar 12 kata per kalimat.
-- Kata yang harus ditekan ditulis dengan huruf kapital di naskah,
-  contoh: "Sudah JATUH, baru dibilang AWAS."
-- Tanda seru dan titik tiga dipakai untuk menandai ledakan dan
-  jeda sebelum kejutan, secukupnya.
+- DILARANG huruf kapital semua di narasi. Mesin pembaca suara
+  mengira kata kapital sebagai singkatan dan mengejanya huruf per
+  huruf. Penegasan ekspresi memakai kalimat pendek, tanda seru di
+  akhir kalimat, dan jeda titik tiga singkat sebelum kejutan.
+- Setiap naskah WAJIB punya bagian "Salinan baca untuk pembaca
+  suara": hanya kalimat yang dibacakan, huruf biasa, angka dan
+  singkatan ditulis sesuai bunyinya, jeda natural seperti orang
+  bercerita, kalimat pendek tegas bertanda seru. Hanya salinan
+  baca itu yang dimasukkan ke pembaca suara, persis apa adanya.
+  Keterangan nada, teks layar, dan gambar adegan tidak ikut masuk.
+- Suara baku kanal: laki-laki Indonesia energik dan tegas
+  (karakter Brave Cloud, id avocado_v2:vg_id_m22), kecepatan
+  sekitar 105. Kalau suara itu tidak tersedia di akun pembuat,
+  pilih suara laki-laki Indonesia paling energik dan tegas yang
+  ada, lalu uji satu adegan dan dengarkan sendiri: intonasi harus
+  tegas dan excited, jeda hanya singkat sebelum kejutan, tidak ada
+  kata yang dieja atau salah baca. Belum benar, perbaiki salinan
+  bacanya dan uji lagi sebelum membuat penuh.
 - Hindari kalimat panjang beranak-pinak; itu yang membuat narator
   terdengar lemah dan mengantuk.
 

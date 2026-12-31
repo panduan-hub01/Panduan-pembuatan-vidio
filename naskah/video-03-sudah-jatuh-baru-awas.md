@@ -19,6 +19,25 @@
 | 36-44 | Makanya jangan heran, habis jatuh dibilang awas, habis hujan dibilang bawa payung. | HABIS HUJAN, BAWA PAYUNG | Tokoh basah kuyup, teman menyodorkan payung |
 | 44-50 | Kamu pernah dibilang awas setelah jatuh? Cerita di komentar. Follow untuk yang berikutnya. | CERITA DI KOMENTAR | Tokoh utama bangun, senyum, jempol ke kamera |
 
+
+## Salinan baca untuk pembaca suara
+
+Hanya teks di bawah ini yang dimasukkan ke pembaca suara, persis apa adanya. Keterangan nada, teks layar, dan gambar adegan tidak ikut dimasukkan.
+
+Sudah jatuh, baru dibilang awas.
+
+Pernah ngalamin? Lagi jalan santai, tiba-tiba terpeleset.
+
+Temanmu bukannya nolong dulu. Dia malah teriak, awas!
+
+Padahal awas itu artinya hati-hati sebelum kejadian. Kalau sudah jatuh, itu namanya laporan.
+
+Tapi anehnya, kita semua begitu. Otak kaget duluan, kata-katanya menyusul belakangan.
+
+Makanya jangan heran, habis jatuh dibilang awas, habis hujan dibilang bawa payung.
+
+Kamu pernah dibilang awas setelah jatuh? Cerita di komentar. follow untuk yang berikutnya.
+
 ## Posting
 
 - Judul: Sudah Jatuh, Baru Dibilang Awas
